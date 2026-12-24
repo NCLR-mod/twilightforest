@@ -39,6 +39,11 @@ fn look(kind: &str) -> Option<(&'static str, BossBarColor, BossBarOverlay)> {
             ("Minoshroom", BossBarColor::Red, BossBarOverlay::Notched10)
         }
         "twilightforest:alpha_yeti" => ("Alpha Yeti", BossBarColor::White, BossBarOverlay::Progress),
+        "twilightforest:knight_phantom" => (
+            "Knight Phantom",
+            BossBarColor::Blue,
+            BossBarOverlay::Notched10,
+        ),
         _ => return None,
     })
 }
@@ -46,6 +51,7 @@ fn look(kind: &str) -> Option<(&'static str, BossBarColor, BossBarOverlay)> {
 /// Makes the bar for a boss that just joined, or takes over the one its type
 /// already has.
 pub(crate) fn attach(host: &mut dyn ServerHost, id: u32, kind: &str) {
+    if !crate::tf_commands::config().boss_bars { return; }
     let Some((name, color, overlay)) = look(kind) else {
         return;
     };
