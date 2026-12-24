@@ -1,210 +1,9 @@
-//! Goal tables for the Twilight Forest creatures, decoded from the Java
-//! `registerGoals` constructors in TwilightForest-Fabric 4.10.x.
-//!
-//! Only behaviours Horizon expresses as a vanilla `GoalSpec` are installed here;
-//! the mod-specific goals (TNT lighting, bread stealing, wool eating, stone
-//! throwing,...) are approximated by `signature_tick` below with server commands.
-//!
-//! Every add is best-effort: a goal a mob body does not accept is refused by
-//! the engine without disturbing the rest of the selector.
+//! Twilight Forest signature behaviours that Java expresses in custom goals
+//! (Quest Ram wool rewards, Troll cobblestone throws, Kobold bread theft, ...).
+//! Driven per entity by `entity_tick_each` alongside the WASM goal sets in
+//! `ai.rs`; cooldowns are keyed by `(entity id, species)` in server ticks.
 
-use mod_api::{GoalSpec, MobFilter, MobRef, ServerHost};
-
-struct Goals {
-    kind: &'static str,
-    goals: &'static [(i32, GoalSpec)],
-    targets: &'static [(i32, GoalSpec)],
-}
-
-static TABLE: &[Goals] = &[
-    Goals { kind: "twilightforest:adherent",
-        goals: &[(1, GoalSpec::Float), (2, GoalSpec::RestrictSun), (3, GoalSpec::FleeSun { speed: 1.0 }), (4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (6, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:alpha_yeti",
-        goals: &[(0, GoalSpec::Float), (5, GoalSpec::Stroll { speed: 2.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:boar",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 1.25, water_range: None }), (3, GoalSpec::Breed { speed: 1.0 }), (4, GoalSpec::Tempt { speed: 1.2, items: Vec::new(), can_scare: false }), (4, GoalSpec::Tempt { speed: 1.2, items: Vec::new(), can_scare: false }), (5, GoalSpec::FollowParent { speed: 1.1 }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 6.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:carminite_ghastguard",
-        goals: &[],
-        targets: &[(1, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:carminite_golem",
-        goals: &[(1, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (2, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (3, GoalSpec::LookAtPlayer { range: 6.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (3, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:death_tome",
-        goals: &[(0, GoalSpec::Float), (4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: true }), (6, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (6, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false })],
-    },
-    Goals { kind: "twilightforest:deer",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 2.0, water_range: None }), (2, GoalSpec::Breed { speed: 1.0 }), (3, GoalSpec::Tempt { speed: 1.25, items: Vec::new(), can_scare: false }), (4, GoalSpec::FollowParent { speed: 1.25 }), (4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 16.0, walk: 1.5, sprint: 1.8 }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::LookAtPlayer { range: 6.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:dwarf_rabbit",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 2.0, water_range: None }), (2, GoalSpec::Breed { speed: 0.8 }), (2, GoalSpec::Tempt { speed: 1.0, items: Vec::new(), can_scare: false }), (3, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 2.0, walk: 0.8, sprint: 1.33 }), (4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.1 }), (4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.1 }), (4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.1 }), (4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.1 }), (5, GoalSpec::Stroll { speed: 0.8, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 6.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:fire_beetle",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false })],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:giant_miner",
-        goals: &[(1, GoalSpec::Float), (4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (6, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:hedge_spider",
-        goals: &[(4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true })],
-        targets: &[(2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:helmet_crab",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::LeapAtTarget { yd: 0.28 }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: None, swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:hostile_wolf",
-        goals: &[(1, GoalSpec::Float), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (4, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (5, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (5, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 }), (3, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 }), (4, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 }), (5, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:ice_crystal",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (2, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (3, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (3, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:knight_phantom",
-        goals: &[],
-        targets: &[(0, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:kobold",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 2.0, water_range: None }), (3, GoalSpec::LeapAtTarget { yd: 0.3 }), (4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:lich",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::RandomLookAround)],
-        targets: &[(2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:lich_minion",
-        goals: &[(2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (7, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false })],
-        targets: &[(2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:lower_goblin_knight",
-        goals: &[(0, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (1, GoalSpec::Float), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:minoshroom",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:minotaur",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:mosquito_swarm",
-        goals: &[(0, GoalSpec::Float), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false })],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:naga",
-        goals: &[(1, GoalSpec::Float), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true })],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false })],
-    },
-    Goals { kind: "twilightforest:penguin",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 1.75, water_range: None }), (2, GoalSpec::Breed { speed: 1.0 }), (3, GoalSpec::Tempt { speed: 0.75, items: Vec::new(), can_scare: false }), (4, GoalSpec::FollowParent { speed: 1.15 }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: None, swim: false, flying: false }), (6, GoalSpec::LookAtPlayer { range: 6.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::LookAtPlayer { range: 5.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:pinch_beetle",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:quest_ram",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 1.38, water_range: None }), (3, GoalSpec::Tempt { speed: 1.0, items: Vec::new(), can_scare: false }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::RandomLookAround)],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:redcap",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 2.0, walk: 1.0, sprint: 2.0 }), (5, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:slime_beetle",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 3.0, walk: 1.25, sprint: 2.0 }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:snow_guardian",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (2, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (3, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (3, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:snow_queen",
-        goals: &[(6, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (8, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:squirrel",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::Panic { speed: 1.38, water_range: None }), (2, GoalSpec::Tempt { speed: 1.0, items: Vec::new(), can_scare: false }), (3, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 2.0, walk: 0.8, sprint: 1.4 }), (3, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.4 }), (3, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.4 }), (3, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.4 }), (3, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 0.8, sprint: 1.4 }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::Stroll { speed: 1.25, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 6.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (8, GoalSpec::RandomLookAround)],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:stable_ice_core",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (2, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (3, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (3, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:swarm_spider",
-        goals: &[(4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true })],
-        targets: &[(2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:tiny_bird",
-        goals: &[(4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 1.0, sprint: 1.25 }), (4, GoalSpec::AvoidEntity { what: MobFilter::Player, max_dist: 8.0, walk: 1.0, sprint: 1.25 })],
-        targets: &[],
-    },
-    Goals { kind: "twilightforest:towerwood_borer",
-        goals: &[(1, GoalSpec::Float), (1, GoalSpec::ClimbOnTopOfPowderSnow), (4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false })],
-        targets: &[(2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:troll",
-        goals: &[(1, GoalSpec::Float), (2, GoalSpec::RestrictSun), (3, GoalSpec::FleeSun { speed: 1.0 }), (5, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (6, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (6, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:unstable_ice_core",
-        goals: &[(0, GoalSpec::Float), (1, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (2, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (3, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (3, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:upper_goblin_knight",
-        goals: &[(0, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (1, GoalSpec::Float), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false }), (7, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:ur_ghast",
-        goals: &[],
-        targets: &[(1, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:winter_wolf",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (3, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: false }), (6, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false })],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:wraith",
-        goals: &[(4, GoalSpec::MeleeAttack { speed: 1.0, follow_unseen: true }), (6, GoalSpec::Stroll { speed: 0.0, interval: 120, water_avoiding: None, swim: true, flying: true }), (7, GoalSpec::RandomLookAround)],
-        targets: &[(1, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: false, must_reach: false, interval: 10 })],
-    },
-    Goals { kind: "twilightforest:yeti",
-        goals: &[(0, GoalSpec::Float), (2, GoalSpec::RandomLookAround), (3, GoalSpec::LookAtPlayer { range: 8.0, probability: 0.02, only_horizontal: false, mobs: false, only: None }), (4, GoalSpec::Stroll { speed: 1.0, interval: 120, water_avoiding: Some(1.0), swim: false, flying: false })],
-        targets: &[(1, GoalSpec::HurtByTarget { alert: false }), (2, GoalSpec::NearestTarget { prey: MobFilter::Player, must_see: true, must_reach: false, interval: 10 })],
-    },
-];
-
-/// Installs the vanilla goal set of `kind` on a mob that just joined the level.
-pub(crate) fn install(host: &mut dyn ServerHost, mob: MobRef, kind: &str) {
-    let Some(entry) = TABLE.iter().find(|e| e.kind == kind) else { return };
-    for (priority, goal) in entry.goals {
-        let mut goal = goal.clone();
-        if let GoalSpec::Tempt { items, .. } = &mut goal
-            && items.is_empty()
-        {
-            items.push("minecraft:wheat".to_owned());
-        }
-        let _ = mob.add_goal(host, *priority, &goal);
-    }
-    for (priority, goal) in entry.targets {
-        let _ = mob.add_target_goal(host, *priority, goal);
-    }
-}
-
-use mod_api::{LevelRef, PlayerRef};
+use mod_api::{EntityRef, LevelRef, PlayerRef, ServerHost};
 use std::collections::HashMap;
 use std::sync::{Mutex, OnceLock};
 
@@ -252,16 +51,16 @@ fn nearest_player(host: &dyn mod_api::Host, level: LevelRef, pos: [f64; 3], rang
 
 /// The mod-specific goals Java expresses in code, approximated on the server
 /// tick with the same triggers and cadences. Called every 20 ticks.
-pub(crate) fn signature_tick(host: &mut dyn ServerHost, tick: u64) {
-    let Some(level) = host.level(crate::DIM) else { return };
-    let Some(entities) = level.all_entities(host) else { return };
-    for entity in entities {
-        let (Some(kind), Some(pos)) = (entity.kind(host), entity.position(host)) else { continue };
-        let kind = kind.id(host);
-        let id = entity.id();
-        let mob = host.mob(entity);
-        let nearest = nearest_player(host, level, pos, 24.0);
-        match kind.as_str() {
+pub(crate) fn signature_tick(host: &mut dyn ServerHost, entity: EntityRef, kind: &str) {
+    if !kind.starts_with("twilightforest:") { return };
+    let Some(pos) = entity.position(host) else { return };
+    let Some(level) = entity.level(host) else { return };
+    let tick = crate::HYDRA_TICKS.load(std::sync::atomic::Ordering::Relaxed);
+    let id = entity.id();
+    let mob = host.mob(entity);
+    let nearest = nearest_player(host, level, pos, 24.0);
+    {
+        match kind {
             "twilightforest:quest_ram" => {
                 // QuestRamEatWoolGoal: eight coloured wools around the ram.
                 if ready(id, "quest_ram", tick, 200) {
