@@ -23,7 +23,11 @@ use std::sync::{Mutex, OnceLock};
 
 mod boss;
 mod cubes;
+mod mobs;
 mod render;
+mod stations;
+mod tf_commands;
+mod uncraft_data;
 
 /// The book identity the recipe-book categories below are declared under,
 /// kept from `register` because a hook cannot make one.
@@ -236,6 +240,8 @@ struct HydraHead {
     aim: [f64; 3],
     /// The attack already struck (flame and bite hit once per state).
     hit: bool,
+    /// Damage accumulated on this head (`HydraHeadContainer.damageTaken`).
+    damage: f32,
 }
 
 #[derive(Default, Clone)]
@@ -372,10 +378,26 @@ fn lich_take_hit(id: i32, attacker: i32) {
     }
 }
 
-/// `Hydra.hurt`: `HEAD_MAX_DAMAGE` of accumulated damage severs one head, which
-/// regrows after `HEAD_RESPAWN_TICKS`. The port has no per-head entity, so the
-/// damage is what the entity took rather than one head's own hitbox.
-fn hydra_take_damage(id: i32, dealt: f32) {
+/// The live head whose mouth is open (`getCurrentMouthOpen() > 0.5`), if any.
+/// The engine has no per-head hitbox, so this is the head the hit is attributed to.
+fn hydra_open_head(id: i32) -> Option<usize> {
+    let heads = hydra_heads().lock().unwrap_or_else(|e| e.into_inner());
+    let state = heads.get(&id)?;
+    state.heads[..state.active.min(HYDRA_MAX_HEADS) as usize]
+        .iter()
+        .position(|h| head_mouth_open(h.state))
+}
+
+/// `Hydra.attackEntityFromPart`'s armor check: is any of this boss's heads
+/// mid-attack with its mouth open?
+fn hydra_mouth_open(id: i32) -> bool {
+    hydra_open_head(id).is_some()
+}
+
+/// `Hydra.hurt` + `HydraHeadContainer.addDamage`: each live head accumulates
+/// its own damage, and one taking more than `HEAD_MAX_DAMAGE` (120) enters
+/// `DYING` -> `DEAD`, regrowing after 140 ticks together with another dead head.
+fn hydra_take_damage(id: i32, dealt: f32, open_head: Option<usize>) {
     if dealt <= 0.0 {
         return;
     }
@@ -389,29 +411,35 @@ fn hydra_take_damage(id: i32, dealt: f32) {
         }
     }
     state.last_hurt = now;
-    state.damage += dealt;
-    while state.damage >= HYDRA_HEAD_DAMAGE && state.active > 0 {
-        state.damage -= HYDRA_HEAD_DAMAGE;
-        state.active -= 1;
-        // The severed head stops attacking (`DYING` -> `DEAD`).
-        state.heads[state.active as usize] = HydraHead {
-            state: HEAD_DEAD,
-            ..Default::default()
-        };
-        state.regrow_at.push(now + HYDRA_HEAD_RESPAWN);
-        if let Ok(mut fx) = HYDRA_FX.get_or_init(Default::default).lock() {
-            fx.push((id, false));
+    let active = state.active.min(HYDRA_MAX_HEADS) as usize;
+    // Prefer the open-mouth head; otherwise spread the hit across the live
+    // heads by attributing it to the one that has taken the least damage.
+    let target = open_head
+        .filter(|i| *i < active)
+        .or_else(|| state.heads[..active].iter().enumerate().min_by(|(_, a), (_, b)| a.damage.total_cmp(&b.damage)).map(|(i, _)| i));
+    if let Some(i) = target {
+        state.heads[i].damage += dealt;
+        if state.heads[i].damage > HYDRA_HEAD_DAMAGE {
+            state.heads[i] = HydraHead {
+                state: HEAD_DEAD,
+                ..Default::default()
+            };
+            state.regrow_at.push(now + HYDRA_HEAD_RESPAWN);
+            // The original also picks one already-dead head to regrow with it.
+            let other = state.heads[..HYDRA_MAX_HEADS as usize]
+                .iter()
+                .enumerate()
+                .filter(|(j, h)| *j != i && h.state == HEAD_DEAD)
+                .map(|(j, _)| j)
+                .nth((next_spawn_random() % 7) as usize % 3);
+            if let Some(other) = other {
+                state.regrow_at.push(now + HYDRA_HEAD_RESPAWN);
+            }
+            if let Ok(mut fx) = HYDRA_FX.get_or_init(Default::default).lock() {
+                fx.push((id, false));
+            }
         }
     }
-}
-
-/// `Hydra.attackEntityFromPart`'s armor check: is any of this boss's heads
-/// mid-attack with its mouth open?
-fn hydra_mouth_open(id: i32) -> bool {
-    let heads = hydra_heads().lock().unwrap_or_else(|e| e.into_inner());
-    heads
-        .get(&id)
-        .is_some_and(|state| state.heads[..state.active.min(7) as usize].iter().any(|h| head_mouth_open(h.state)))
 }
 
 /// `UrGhast.hurtServer` + `switchPhase`: the tantrum takes a tenth of the
@@ -709,6 +737,59 @@ fn boss_skills_tick(host: &mut dyn ServerHost) {
                         "execute positioned {x} {y} {z} as @e[type=twilightforest:knight_phantom,distance=..24] \
                          run effect give @s minecraft:speed 2 1 true"
                     ));
+                }
+                "twilightforest:knight_phantom" if phase % 20 == 10 => {
+                    // `PhantomThrowWeaponGoal`: hurls a knight's weapon at the
+                    // player; the port uses a damaging trident projectile.
+                    if let Some((pos, name)) = players.iter().min_by(|a, b| {
+                        let da = (a.0[0] - x).powi(2) + (a.0[2] - z).powi(2);
+                        let db = (b.0[0] - x).powi(2) + (b.0[2] - z).powi(2);
+                        da.total_cmp(&db)
+                    }) {
+                        let dx = pos[0] - x;
+                        let dy = pos[1] + 1.0 - y;
+                        let dz = pos[2] - z;
+                        let len = (dx * dx + dy * dy + dz * dz).sqrt().max(0.001);
+                        let _ = host.commands().run_command(&format!(
+                            "execute positioned {x} {y} {z} run summon minecraft:trident {:.2} {:.2} {:.2} \
+                             {{Motion:[{:.3},{:.3},{:.3}],ShotFromCrossbow:1b,Damage:7.0f}}",
+                            x, y + 1.0, z, dx / len * 1.1, dy / len * 1.1 + 0.1, dz / len * 1.1
+                        ));
+                        let _ = name;
+                    }
+                }
+                "twilightforest:alpha_yeti" => {
+                    // `AlphaYeti`: YetiTiredGoal (100 ticks) then YetiRampageGoal
+                    // (180 ticks) with RangedAttackGoal's snowball spread.
+                    let tired = phase % 280 < 20;
+                    let _ = host.commands().run_command(&format!(
+                        "execute positioned {x} {y} {z} as @e[type=twilightforest:alpha_yeti,distance=..2,limit=1] \
+                         run effect give @s minecraft:{} 2 1 true",
+                        if tired { "slowness" } else { "speed" }
+                    ));
+                    if !tired && phase % 40 == 0
+                        && let Some((pos, _)) = players.iter().min_by(|a, b| {
+                            let da = (a.0[0] - x).powi(2) + (a.0[2] - z).powi(2);
+                            let db = (b.0[0] - x).powi(2) + (b.0[2] - z).powi(2);
+                            da.total_cmp(&db)
+                        })
+                    {
+                        let dx = pos[0] - x;
+                        let dy = pos[1] + 1.0 - y;
+                        let dz = pos[2] - z;
+                        let len = (dx * dx + dy * dy + dz * dz).sqrt().max(0.001);
+                        for spread in [-0.18_f64, 0.0, 0.18] {
+                            let (vx, vz) = (
+                                (dx / len * 1.2 + -dz / len * spread),
+                                (dz / len * 1.2 + dx / len * spread),
+                            );
+                            let _ = host.commands().run_command(&format!(
+                                "execute positioned {x} {y} {z} run summon minecraft:snowball {:.2} {:.2} {:.2} \
+                                 {{Motion:[{vx:.3},{:.3},{vz:.3}]}}",
+                                x, y + 2.0, z, dy / len * 1.2 + 0.15
+                            ));
+                        }
+                    }
                 }
                 "twilightforest:ur_ghast" => {
                     // `UrGhast.customServerAiStep` + `UrGhastAttackGoal`, ticked
@@ -1666,6 +1747,11 @@ const DRYING_RECIPES: &[(&str, &str, u32)] = &[
 /// ready (`DryingRackBlockEntity`'s timer, `filter_time` ticks).
 static DRYING_PENDING: OnceLock<Mutex<HashMap<(String, [i32; 3]), (String, u64)>>> =
     OnceLock::new();
+
+/// Shared with the drying-rack menu for its timer and persistence.
+pub(crate) fn drying_state() -> &'static Mutex<HashMap<(String, [i32; 3]), (String, u64)>> {
+    DRYING_PENDING.get_or_init(Default::default)
+}
 /// The mod's own tick count, since the rack's timer needs one the host exposes
 /// nowhere the part can read.
 static DRYING_TICKS: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
@@ -1703,10 +1789,49 @@ impl BlockPart for DryingRack {
         };
         slot.insert((result.to_string(), now + u64::from(*ticks)));
         drop(pending);
+        stations::drying_save(host);
         // `ItemStack.shrink(1)` on the hand that clicked: a survival player gives
         // the rack one item, a creative one gives none, as the original does.
         consume_one(host,player,click.hand,stack);
         Some(InteractionResult::Consume)
+    }
+
+    fn use_without_item(
+        &self,
+        host: &mut dyn ServerHost,
+        event: &mut UseWithoutItemEvent<'_>,
+    ) -> Option<InteractionResult> {
+        let click = event.click;
+        let player = host.player(click.player)?;
+        let dim = player.entity().level(host)?.dimension().id(host)?.to_owned();
+        if drying_state().lock().unwrap_or_else(|e| e.into_inner()).contains_key(&(dim, click.pos)) {
+            stations::open_drying(host, player, click.pos)
+        } else {
+            None
+        }
+    }
+}
+
+/// The uncrafting table: opens a menu that takes a crafted item apart into
+/// the ingredients recorded in `data/twilightforest/recipe`.
+struct UncraftingTable;
+
+#[mod_api::horizon_part]
+impl BlockPart for UncraftingTable {
+    fn use_without_item(
+        &self,
+        host: &mut dyn ServerHost,
+        event: &mut UseWithoutItemEvent<'_>,
+    ) -> Option<InteractionResult> {
+        stations::on_use_without_item(host, event, stations::Kind::Uncrafting)
+    }
+
+    fn use_item_on(
+        &self,
+        host: &mut dyn ServerHost,
+        event: &mut UseItemOnEvent<'_>,
+    ) -> Option<InteractionResult> {
+        stations::on_use_item_on(host, event, stations::Kind::Uncrafting)
     }
 }
 
@@ -1729,6 +1854,9 @@ fn drying_tick(host: &mut dyn ServerHost) {
         });
         due
     };
+    if !due.is_empty() {
+        stations::drying_save(host);
+    }
     for (dimension, pos, result) in due {
         let x = f64::from(pos[0]) + 0.5;
         let y = f64::from(pos[1]) + 1.0;
@@ -1768,11 +1896,11 @@ const NAGA_JAM_TICKS: u32 = 5;
 /// and how many ticks of "was moving" credit are left.
 static NAGA_JAM: OnceLock<Mutex<HashMap<u32, (f64, f64, u32, u32)>>> = OnceLock::new();
 
-/// `NagaSmashGoal`: a Naga held up by blocks smashes the leaves inside its box.
-/// The original also smashes other blocks when `shouldDestroyAllBlocks()`
-/// (`isCharging() || !isMobWithinHomeArea(this)`), which this port does not
-/// model, so only leaves go. The host API has no `horizontalCollision`, so a
-/// jam is inferred: the head was travelling, then stopped while still trying 閳?/// a Naga standing still (no AI, no target) never smashes.
+/// `NagaSmashGoal`: a Naga held up by blocks smashes the leaves inside its box,
+/// and all breakable non-block-entity blocks while charging or outside its home
+/// area (`shouldDestroyAllBlocks`). The host API has no `horizontalCollision`,
+/// so a jam is inferred: the head was travelling, then stopped while still
+/// trying to move; a Naga standing still (no AI, no target) never smashes.
 fn naga_smash(host: &mut dyn ServerHost, level: &LevelRef, id: u32, pos: [f64; 3]) {
     let jammed = {
         let mut jams = NAGA_JAM
@@ -1833,6 +1961,32 @@ fn naga_smash(host: &mut dyn ServerHost, level: &LevelRef, id: u32, pos: [f64; 3
     let Some(air) = host.block_state_id("minecraft:air") else {
         return;
     };
+    // `NagaSmashGoal.shouldDestroyAllBlocks`: `isCharging() || !isMobWithinHomeArea(this)`.
+    // The engine has no charging flag, so a head that was moving credit is our
+    // charge proxy, and `boss_homes` supplies the home point and radius.
+    let charging = NAGA_JAM.get_or_init(Default::default)
+        .lock()
+        .unwrap_or_else(|e| e.into_inner())
+        .get(&id)
+        .is_some_and(|(_, _, _, credit)| *credit > 0);
+    let outside_home = boss_homes()
+        .lock()
+        .unwrap_or_else(|e| e.into_inner())
+        .iter()
+        .filter(|(boss, _, _)| boss.id() == id)
+        .any(|(_, home, radius)| {
+            let dx = pos[0] - home[0];
+            let dy = pos[1] - home[1];
+            let dz = pos[2] - home[2];
+            dx * dx + dy * dy + dz * dz > radius * radius
+        });
+    let destroy_all = charging || outside_home;
+    const UNBREAKABLE: &[&str] = &[
+        "minecraft:bedrock", "minecraft:obsidian", "minecraft:crying_obsidian",
+        "minecraft:barrier", "minecraft:command_block", "minecraft:structure_block",
+        "minecraft:reinforced_deepslate", "minecraft:end_portal_frame",
+        "twilightforest:twilight_portal", "twilightforest:twilight_portal_safe",
+    ];
     let half = NAGA_WIDTH / 2.0;
     let x0 = (pos[0] - half - 0.75).floor() as i32;
     let x1 = (pos[0] + half + 0.75).floor() as i32;
@@ -1846,10 +2000,19 @@ fn naga_smash(host: &mut dyn ServerHost, level: &LevelRef, id: u32, pos: [f64; 3
                 let Some(state) = level.block_state(host, [x, y, z]) else {
                     continue;
                 };
-                if host
+                let block = state.block().id(host);
+                let is_leaves = host
                     .block_in_tag(state.block(), "minecraft:leaves")
-                    .unwrap_or(false)
-                {
+                    .unwrap_or(false);
+                let breakable = if is_leaves {
+                    true
+                } else if destroy_all {
+                    !UNBREAKABLE.contains(&block.as_str())
+                        && host.block_entity(*level, [x, y, z]).is_none()
+                } else {
+                    false
+                };
+                if breakable {
                     let _ = level.set_block(
                         host,
                         [x, y, z],
@@ -2813,10 +2976,11 @@ fn tick_portal(host: &mut dyn ServerHost, player: PlayerRef) {
     let Some(pos) = entity.position(host) else {
         return;
     };
-    schedule_portal(host, uuid, level, pos);
+    let creative = player.is_creative(host).unwrap_or(false);
+    schedule_portal(host, uuid, level, pos, creative);
 }
 
-fn schedule_portal(host: &mut dyn ServerHost, uuid: u128, level: LevelRef, pos: [f64;3]) {
+fn schedule_portal(host: &mut dyn ServerHost, uuid: u128, level: LevelRef, pos: [f64;3], creative: bool) {
     let anchor = portal_below(level,host,pos);
     let dim = anchor.and_then(|_| level.dimension().id(host));
     let mut tasks = player_tasks().lock().unwrap_or_else(|e| e.into_inner());
@@ -2842,7 +3006,9 @@ fn schedule_portal(host: &mut dyn ServerHost, uuid: u128, level: LevelRef, pos: 
         .lock()
         .unwrap_or_else(|e| e.into_inner())
         .insert(token, (uuid,world,at));
-    if host.schedule_task(PORTAL_DELAY, token).is_err() {
+    let cfg = tf_commands::config();
+    let delay = if creative { cfg.portal_creative_delay } else { cfg.portal_default_delay };
+    if host.schedule_task(delay, token).is_err() {
         player_tasks()
             .lock()
             .unwrap_or_else(|e| e.into_inner())
@@ -3855,6 +4021,7 @@ const PASSIVE_KINDS: &[&str] = &[
 /// One tick of the mod's natural spawner: every 400 ticks, look for a loaded
 /// column near the player and summon a fitting mob there.
 fn natural_spawn_tick(host: &mut dyn ServerHost, player: PlayerRef) {
+    if !tf_commands::config().natural_spawn { return; }
     let uuid = player.uuid();
     let count = {
         let mut counts = spawn_ticks().lock().unwrap_or_else(|e| e.into_inner());
@@ -4280,13 +4447,20 @@ impl Hooks for TwilightForest {
         crate::render::register_renderers(event);
     }
 
-    /// Gives a boss its goals as it joins a level, and the bar its fight shows.
+    /// Gives a boss or a Twilight Forest creature its goal set as it joins.
     fn entity_join_level(
         &self,
         host: &mut dyn ServerHost,
         event: &mut mod_api::EntityJoinLevelEvent<'_>,
     ) -> Flow {
-        crate::boss::on_join(host, event)
+        let flow = crate::boss::on_join(host, event);
+        if crate::boss::boss_of(&event.kind).is_none()
+            && let Some(handle) = host.entity(event.entity)
+            && let Some(mob) = host.mob(handle)
+        {
+            crate::mobs::install(host, mob, &event.kind);
+        }
+        flow
     }
 
     /// Sizes a boss to the box the original gives it.
@@ -4630,8 +4804,36 @@ impl Hooks for TwilightForest {
 
     /// The Seeker Bow's arrows home toward the nearest mob: every server tick,
     /// steer each tracked arrow's velocity at its target.
+    fn menu_clicked(&self, host: &mut dyn ServerHost, event: &mut MenuClickedEvent) {
+        stations::click(host, event);
+    }
+
+    fn menu_closed(&self, _host: &mut dyn ServerHost, event: &mut MenuClosedEvent) {
+        stations::close(event.uuid, event.window);
+    }
+
+    fn screen_render_post(&self, host: &dyn ClientHost, event: &mut ScreenRenderPostEvent<'_>) {
+        stations::render_overlay(host, event);
+    }
+
+    fn register_commands(&self, _host: &mut dyn ServerHost, event: &mut RegisterCommandsEvent<'_>) {
+        tf_commands::register(event);
+    }
+
+    fn run_mod_command(&self, host: &mut dyn ServerHost, event: &mut RunModCommandEvent<'_>) -> Flow {
+        tf_commands::run(host, event)
+    }
+
     fn server_tick(&self, host: &mut dyn ServerHost, _event: &mut ServerTickEvent<'_>) {
-        HYDRA_TICKS.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        static CONFIG_LOADED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+        if !CONFIG_LOADED.swap(true, std::sync::atomic::Ordering::Relaxed) {
+            tf_commands::load(host);
+            stations::drying_load(host);
+        }
+        let tick = HYDRA_TICKS.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        if tick % 20 == 0 {
+            crate::mobs::signature_tick(host, tick);
+        }
         naga_segments_tick(host);
         boss_spawner_tick(host);
         boss_home_tick(host);
@@ -4831,6 +5033,18 @@ impl Hooks for TwilightForest {
         _level: &mut dyn LevelRandomHost,
         event: &mut LivingDamagePreEvent<'_>,
     ) {
+        if event.kind == "twilightforest:hydra" {
+            // `Hydra.attackEntityFromPart`: a closed mouth takes 1/8 damage.
+            if hydra_open_head(event.entity).is_none() {
+                let reduced = (event.container.new_damage() / 8.0).round();
+                event.container.set_new_damage(reduced);
+            }
+            return;
+        }
+        if event.kind == "twilightforest:ur_ghast" {
+            ur_ghast_take_damage(event.entity, event.container.new_damage(), event.container);
+            return;
+        }
         if event.kind != "twilightforest:lich" {
             return;
         }
@@ -4864,6 +5078,10 @@ impl Hooks for TwilightForest {
         _level: &mut dyn LevelRandomHost,
         event: &mut LivingDamagePostEvent<'_>,
     ) {
+        if event.kind == "twilightforest:hydra" && event.container.inflicted() > 0.0 {
+            let open = hydra_open_head(event.entity);
+            hydra_take_damage(event.entity, event.container.inflicted(), open);
+        }
         if event.kind == "twilightforest:lich" && event.container.inflicted() > 0.0 {
             // `Lich.hurtServer`: a hit counts toward its escape; the attacker it
             // teleports to is the hit's causing entity, or the direct one.
@@ -4937,6 +5155,8 @@ impl Hooks for TwilightForest {
             let block = r.block_key(id);
             r.block_part(block, ChestOpener);
         }
+        let uncrafting = r.block_key("twilightforest:uncrafting_table");
+        r.block_part(uncrafting, UncraftingTable);
         let pedestal = r.block_key("twilightforest:trophy_pedestal");
         r.block_part(pedestal, TrophyPedestal);
         let lock = r.block_key("twilightforest:locked_vanishing_block");
@@ -5094,7 +5314,8 @@ impl Hooks for TwilightForest {
         let Some(level) = entity.level(host) else {
             return Flow::Continue;
         };
-        schedule_portal(host, event.player, level, event.to);
+        let creative = player.is_creative(host).unwrap_or(false);
+        schedule_portal(host, event.player, level, event.to, creative);
         Flow::Continue
     }
 
