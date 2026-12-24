@@ -24,10 +24,13 @@ use std::sync::{Mutex, OnceLock};
 mod boss;
 mod cubes;
 mod mobs;
+mod progression;
 mod render;
 mod stations;
 mod tf_commands;
 mod uncraft_data;
+mod world_data;
+mod worldgen;
 
 /// The book identity the recipe-book categories below are declared under,
 /// kept from `register` because a hook cannot make one.
@@ -69,6 +72,48 @@ const MAP_ID_MAGIC: i32 = 9101;
 const MAP_ID_MAZE: i32 = 9102;
 const MAP_ID_ORE: i32 = 9103;
 const MAP_ID_BOSS: i32 = 9104;
+
+/// Explored 16x16 block cells per player UUID, persisted in
+/// `tf_explored_v1.txt`; the magic map only paints cells the player has visited.
+static EXPLORED: OnceLock<Mutex<HashMap<(u128, [i32; 2]), ()>>> = OnceLock::new();
+static EXPLORED_DIRTY: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+
+fn explored() -> &'static Mutex<HashMap<(u128, [i32; 2]), ()>> {
+    EXPLORED.get_or_init(Default::default)
+}
+
+fn load_explored(host: &dyn ServerHost) {
+    let Ok(path) = ConfigPath::new("tf_explored_v1.txt") else { return };
+    let Ok(bytes) = host.world_data_files().read(&path) else { return };
+    let Ok(text) = std::str::from_utf8(&bytes) else { return };
+    let mut map = explored().lock().unwrap_or_else(|e| e.into_inner());
+    for line in text.lines() {
+        let mut parts = line.split_whitespace();
+        let (Some(uuid), Some(cx), Some(cz)) = (parts.next(), parts.next(), parts.next()) else { continue };
+        let (Ok(uuid), Ok(cx), Ok(cz)) = (uuid.parse::<u128>(), cx.parse::<i32>(), cz.parse::<i32>())
+        else { continue };
+        map.insert((uuid, [cx, cz]), ());
+    }
+}
+
+fn save_explored(host: &dyn ServerHost) {
+    if !EXPLORED_DIRTY.swap(false, std::sync::atomic::Ordering::Relaxed) { return; }
+    let Ok(path) = ConfigPath::new("tf_explored_v1.txt") else { return };
+    let map = explored().lock().unwrap_or_else(|e| e.into_inner());
+    let mut out = String::new();
+    for (uuid, [cx, cz]) in map.keys() {
+        out.push_str(&format!("{uuid} {cx} {cz}\n"));
+    }
+    let _ = host.world_data_files().write(&path, out.as_bytes());
+}
+
+fn mark_explored(uuid: u128, pos: [f64; 3]) {
+    let cell = [(pos[0].floor() as i32).div_euclid(16), (pos[2].floor() as i32).div_euclid(16)];
+    if explored().lock().unwrap_or_else(|e| e.into_inner()).insert((uuid, cell), ()).is_some() {
+        return;
+    }
+    EXPLORED_DIRTY.store(true, std::sync::atomic::Ordering::Relaxed);
+}
 
 /// Ticks of standing in a portal before the trip (the original's portal timer).
 const PORTAL_DELAY: u32 = 60;
@@ -2143,6 +2188,9 @@ fn boss_spawner_tick(host: &mut dyn ServerHost) {
                         if dx * dx + dy * dy + dz * dz > (*range as f64) * (*range as f64) {
                             continue;
                         }
+                        if !progression::unlocked(host, player, boss) {
+                            continue;
+                        }
                         // `getBlockState(below).getCollisionShape().isEmpty()`:
                         // a free block below takes the boss instead.
                         let below_free = level
@@ -3060,7 +3108,7 @@ fn map_color(name: &str) -> u8 {
 /// The original's magic map shows the explored dimension; sampling the world
 /// surface in a 128-block square and mapping block kinds to vanilla map
 /// colours gives the same reading at the map's scale 0 (one pixel = one block,
-/// four sampled blocks per pixel in this first pass to keep the read cheap).
+/// one sampled block per pixel, with an explored-area mask like the original).
 fn magic_map_image(
     host: &mut dyn ServerHost,
     player: PlayerRef,
@@ -3076,15 +3124,18 @@ fn magic_map_image(
     let Some(dimension) = level.dimension().id(host) else {
         return None;
     };
+    let uuid = player.uuid();
+    mark_explored(uuid, position);
+    save_explored(host);
     let center_x = position[0].floor() as i32;
     let center_z = position[2].floor() as i32;
-    // Two pixels per sampled block: a 128x128 picture read as 64x64 columns,
-    // which keeps the whole map draw inside the guest's per-call budget.
-    const SAMPLE: usize = 64;
+    // One pixel per block: the original's scale-0 magic map (128x128 columns,
+    // 2 blocks per column read from `read_columns`, well inside MAX_READ).
+    const SAMPLE: usize = 128;
     let mut columns = Vec::with_capacity(SAMPLE * SAMPLE);
     for row in 0..SAMPLE {
         for column in 0..SAMPLE {
-            columns.push((center_x - 64 + column as i32 * 2, center_z - 64 + row as i32 * 2));
+            columns.push((center_x - 64 + column as i32, center_z - 64 + row as i32));
         }
     }
     let read = match host.read_columns(&dimension, &columns, Heightmap::WorldSurface, (1, 0)) {
@@ -3112,6 +3163,8 @@ fn magic_map_image(
             let Some(Some(height)) = heights.get(index).copied() else {
                 continue;
             };
+            let bx = center_x - 64 + column as i32;
+            let bz = center_z - 64 + row as i32;
             let palette_index = read.blocks.get(index).copied().unwrap_or(u16::MAX) as usize;
             let (Some(color), Some(ore)) = (
                 palette_colors.get(palette_index).copied(),
@@ -3142,10 +3195,9 @@ fn magic_map_image(
             } else {
                 color.saturating_mul(4).saturating_add(shade)
             };
-            for dy in 0..2 {
-                for dx in 0..2 {
-                    pixels[(row * 2 + dy) * 128 + column * 2 + dx] = packed;
-                }
+            let cell = [(bx).div_euclid(16), (bz).div_euclid(16)];
+            if explored().lock().unwrap_or_else(|e| e.into_inner()).contains_key(&(uuid, cell)) {
+                pixels[row * 128 + column] = packed;
             }
         }
     }
@@ -3228,11 +3280,28 @@ fn draw_boss_markers(
     center_z: i32,
     pixels: &mut [u8],
 ) {
-    // The pinned SDK build (7ec3f5b) only answers `structures_at` for a
-    // single position, so a resident-chunk scan of every boss structure is
-    // out of the wasm budget: the icons stay off until the SDK answers a
-    // level-wide structure query again.
-    let _ = (host, level, center_x, center_z);
+    // Real structure starts from the engine's resident-chunk query, plus live
+    // boss entities, pinned to the picture edge when outside the 128x128 frame.
+    for (structure, color) in BOSS_STRUCTURES {
+        let Some(starts) = level.loaded_structure_starts(host, structure) else { continue };
+        for [sx, sy, sz] in starts {
+            let px = (sx - center_x + 64).clamp(4, 123);
+            let pz = (sz - center_z + 64).clamp(4, 123);
+            draw_boss_icon(pixels, px, pz, *color);
+            let _ = sy;
+        }
+    }
+    if let Some(entities) = level.all_entities(host) {
+        for entity in entities {
+            let Some(kind) = entity.kind(host) else { continue };
+            let id = kind.id(host);
+            let Some((_, color)) = BOSS_MARKERS.iter().find(|(k, _)| *k == id) else { continue };
+            let Some(pos) = entity.position(host) else { continue };
+            let px = (pos[0].floor() as i32 - center_x + 64).clamp(4, 123);
+            let pz = (pos[2].floor() as i32 - center_z + 64).clamp(4, 123);
+            draw_boss_icon(pixels, px, pz, *color);
+        }
+    }
 }
 /// `"<phase name>"` for the game time's moon phase (day 0 is a full moon).
 fn moon_phase_name(game_time: i64) -> &'static str {
@@ -4318,6 +4387,11 @@ impl BlockPart for BossSpawner {
     ) -> Option<InteractionResult> {
         let click = event.click;
         let pos = click.pos;
+        let player = host.player(click.player)?;
+        if !progression::unlocked(host, player, self.boss) {
+            progression::blocked(host, player, self.boss);
+            return Some(InteractionResult::SuccessServer);
+        }
         let x = f64::from(pos[0]) + 0.5;
         let y = f64::from(pos[1]) + 1.0;
         let z = f64::from(pos[2]) + 0.5;
@@ -4518,6 +4592,7 @@ impl Hooks for TwilightForest {
     /// Charm of Keeping: the death happens but the inventory is lifted into a
     /// kept-slots table before the drops run and put back after the respawn.
     fn living_death(&self, host: &mut dyn ServerHost, event: &mut LivingDeathEvent<'_>) -> Flow {
+        crate::progression::on_boss_death(host, event);
         if event.kind != "minecraft:player" {
             return Flow::Continue;
         }
@@ -4773,8 +4848,22 @@ impl Hooks for TwilightForest {
         }
     }
 
+    fn player_advancement_done(
+        &self,
+        host: &mut dyn ServerHost,
+        event: &mut PlayerAdvancementDoneEvent<'_>,
+    ) {
+        crate::progression::on_advancement(host, event);
+    }
+
     fn player_tick_post(&self, host: HostSide<'_>, event: &mut PlayerTickPostEvent) {
         if let HostSide::Server(host) = host {
+            if let Some(player) = host.player(event.player.uuid())
+                && let Some(pos) = player.entity().position(host)
+                && player.entity().level(host).and_then(|l| l.dimension().id(host)).as_deref() == Some(crate::DIM)
+            {
+                mark_explored(player.uuid(), pos);
+            }
             natural_spawn_tick(host, event.player);
             // Single-player has no guest movement reports, so `player_move` never
             // hears the local player; check the portal from the tick instead.
@@ -4804,6 +4893,10 @@ impl Hooks for TwilightForest {
 
     /// The Seeker Bow's arrows home toward the nearest mob: every server tick,
     /// steer each tracked arrow's velocity at its target.
+    fn chunk_load(&self, host: &mut dyn ServerHost, event: &mut ChunkLoadEvent<'_>) {
+        crate::worldgen::on_chunk_load(host, event);
+    }
+
     fn menu_clicked(&self, host: &mut dyn ServerHost, event: &mut MenuClickedEvent) {
         stations::click(host, event);
     }
@@ -4829,11 +4922,15 @@ impl Hooks for TwilightForest {
         if !CONFIG_LOADED.swap(true, std::sync::atomic::Ordering::Relaxed) {
             tf_commands::load(host);
             stations::drying_load(host);
+            worldgen::load(host);
+            load_explored(host);
+            progression::load(host);
         }
         let tick = HYDRA_TICKS.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
         if tick % 20 == 0 {
             crate::mobs::signature_tick(host, tick);
         }
+        crate::worldgen::worldgen_tick(host);
         naga_segments_tick(host);
         boss_spawner_tick(host);
         boss_home_tick(host);
