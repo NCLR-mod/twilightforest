@@ -63,9 +63,22 @@ impl EntityRenderer for Body {
             .as_ref()
             .map_or(entity.yaw, |living| living.body_rot);
         draw.rotate_about([0.0, 1.0, 0.0], -rot, [0.0, 0.0, 0.0]);
-        if let Some(living) = entity.living.as_ref() {
+        let living = entity.living.as_ref();
+        if let Some(living) = living {
             let scale = living.scale * living.age_scale;
             draw.scale([scale, scale, scale]);
+            // `LivingEntity.deathTime`: tip the body over the first 20 ticks.
+            if living.death_time > 0.0 {
+                draw.rotate_about([1.0, 0.0, 0.0], (living.death_time / 20.0 * 90.0).min(90.0), [0.0, 0.0, 0.0]);
+            }
+            // Dinnerbone / Grumm: stand upside down.
+            if living.is_upside_down {
+                draw.rotate_about([0.0, 0.0, 1.0], 180.0, [0.0, 1.0, 0.0]);
+            }
+            // Sleeping: lay the body flat.
+            if living.pose == mod_api::Pose::Sleeping {
+                draw.rotate_about([1.0, 0.0, 0.0], 90.0, [0.0, 0.0, 0.0]);
+            }
         }
         // The model's own scale, which the original's renderer applies too: a
         // ghast's cage is one block and its body is fourteen.
@@ -79,8 +92,43 @@ impl EntityRenderer for Body {
         if self.mob.lift != 0.0 {
             draw.translate([0.0, self.mob.lift / 16.0, 0.0]);
         }
+        // Walk cycle, head turn and breathing from `LivingEntityRenderState`:
+        // cubes near the bottom swing like legs, cubes near the top turn with
+        // the head, and the whole body breathes gently while idle.
+        let walk = living.map_or(0.0, |l| l.walk_animation_pos * 0.6662);
+        let speed = living.map_or(0.0, |l| l.walk_animation_speed);
+        let head_yaw = living.map_or(0.0, |l| l.y_rot);
+        let head_pitch = living.map_or(0.0, |l| l.x_rot);
+        let breath = (entity.age * 0.08).sin() * 0.015;
+        if breath.abs() > 0.001 {
+            draw.translate([0.0, breath, 0.0]);
+        }
         for cube in self.mob.cubes {
-            draw_cube(draw, self.mob, cube);
+            // y grows downward from the pivot 24 texels above the feet.
+            let top = cube.y;
+            let bottom = cube.y + cube.h;
+            let leg = speed > 0.01 && bottom > 17.0;
+            let head = top < 9.0 && (head_yaw.abs() > 0.5 || head_pitch.abs() > 0.5);
+            if leg || head {
+                draw.push();
+                let pivot = [
+                    ((cube.x + cube.w * 0.5) / 16.0) as f32,
+                    ((24.0 - cube.y - cube.h * 0.5) / 16.0) as f32,
+                    ((cube.z + cube.d * 0.5) / 16.0) as f32,
+                ];
+                if leg {
+                    let swing = walk.sin() * speed * 28.0;
+                    draw.rotate_about([1.0, 0.0, 0.0], swing, pivot);
+                }
+                if head {
+                    draw.rotate_about([0.0, 1.0, 0.0], head_yaw, pivot);
+                    draw.rotate_about([1.0, 0.0, 0.0], head_pitch, pivot);
+                }
+                draw_cube(draw, self.mob, cube);
+                draw.pop();
+            } else {
+                draw_cube(draw, self.mob, cube);
+            }
         }
 
         draw.pop();
