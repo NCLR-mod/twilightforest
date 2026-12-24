@@ -196,7 +196,7 @@ pub fn register(event: &mut RegisterCommandsEvent<'_>) {
     );
 }
 
-fn say(host: &dyn ServerHost, text: impl AsRef<str>) {
+pub(crate) fn say(host: &dyn ServerHost, text: impl AsRef<str>) {
     let _ = host.messages().broadcast(Text::literal(text.as_ref()));
 }
 
