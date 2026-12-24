@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "twilightforest:block/tf_trophy_snow_queen_wall",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "twilightforest:block/tf_trophy_snow_queen_wall",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "twilightforest:block/tf_trophy_snow_queen_wall",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "twilightforest:block/tf_trophy_snow_queen_wall",
+   "y": 270
+  }
+ }
+}

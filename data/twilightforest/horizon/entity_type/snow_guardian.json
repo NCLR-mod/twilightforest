@@ -1,0 +1,14 @@
+{
+ "template": "minecraft:snow_golem",
+ "attributes": {
+  "minecraft:max_health": 20.0,
+  "minecraft:movement_speed": 0.22
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.snow_guardian.ambient",
+  "hurt": "twilightforest:entity.twilightforest.snow_guardian.hurt",
+  "death": "twilightforest:entity.twilightforest.snow_guardian.death"
+ },
+ "model": "twilightforest:snow_guardian#main",
+ "texture": "twilightforest:entity/equipment/humanoid/ironwood"
+}

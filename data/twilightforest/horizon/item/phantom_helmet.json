@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:iron_helmet",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "twilightforest:phantom"
+  },
+  "minecraft:max_damage": 300
+ },
+ "max_stack_size": 1
+}

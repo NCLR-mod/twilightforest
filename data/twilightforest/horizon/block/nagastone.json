@@ -1,0 +1,25 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "variant": {
+   "type": "enum",
+   "values": [
+    "axis_x",
+    "axis_y",
+    "axis_z",
+    "east_down",
+    "east_up",
+    "north_down",
+    "north_up",
+    "solid",
+    "south_down",
+    "south_up",
+    "west_down",
+    "west_up"
+   ]
+  }
+ },
+ "default_state": {
+  "variant": "axis_x"
+ }
+}

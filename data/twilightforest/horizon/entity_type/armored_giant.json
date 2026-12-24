@@ -1,0 +1,13 @@
+{
+ "template": "minecraft:husk",
+ "attributes": {
+  "minecraft:max_health": 200.0,
+  "minecraft:movement_speed": 0.2,
+  "minecraft:attack_damage": 18.0,
+  "minecraft:armor": 10.0,
+  "minecraft:follow_range": 64.0,
+  "minecraft:scale": 4.0
+ },
+ "model": "twilightforest:armored_giant#main",
+ "texture": "twilightforest:entity/armored_giant"
+}

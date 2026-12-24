@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:iron_hoe",
+ "components": {
+  "minecraft:max_damage": 350
+ },
+ "max_stack_size": 1
+}

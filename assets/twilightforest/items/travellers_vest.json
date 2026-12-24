@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:condition","on_false":{"type":"minecraft:model","model":"twilightforest:item/travellers_vest"},"on_true":{"type":"minecraft:model","model":"twilightforest:item/travellers_vest_broken"},"property":"minecraft:broken"}}

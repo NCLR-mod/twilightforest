@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "state": {
+   "type": "enum",
+   "values": [
+    "builder_active",
+    "builder_inactive",
+    "builder_timeout"
+   ]
+  }
+ },
+ "default_state": {
+  "state": "builder_active"
+ }
+}

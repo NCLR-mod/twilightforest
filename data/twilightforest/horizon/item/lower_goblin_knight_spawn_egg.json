@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:lower_goblin_knight"
+  },
+  "minecraft:item_model": "twilightforest:lower_goblin_knight_spawn_egg"
+ }
+}

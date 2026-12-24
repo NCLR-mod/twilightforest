@@ -1,0 +1,24 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:clearing",
+  "twilightforest:oak_savannah",
+  "twilightforest:forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:feature/ruins/grove_arch",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

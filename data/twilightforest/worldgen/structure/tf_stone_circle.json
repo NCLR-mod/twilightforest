@@ -1,0 +1,24 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:clearing",
+  "twilightforest:oak_savannah",
+  "twilightforest:highlands"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:feature/ruins/stone_circle",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:piglin",
+ "attributes": {
+  "minecraft:max_health": 24.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:attack_damage": 5.0,
+  "minecraft:follow_range": 40.0
+ },
+ "texture": "twilightforest:entity/redcapsapper",
+ "model": "twilightforest:redcap#main"
+}

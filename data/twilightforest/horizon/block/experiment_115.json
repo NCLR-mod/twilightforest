@@ -1,0 +1,32 @@
+{
+ "template": "minecraft:cake",
+ "state_properties": {
+  "omnomnom": {
+   "type": "enum",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  "regenerate": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "omnomnom": "0",
+  "regenerate": "false"
+ },
+ "components": {
+  "minecraft:food": {
+   "nutrition": 4,
+   "saturation": 2.4
+  },
+  "minecraft:consumable": {}
+ }
+}

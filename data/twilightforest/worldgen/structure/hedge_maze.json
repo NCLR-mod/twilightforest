@@ -1,0 +1,29 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:clearing",
+  "twilightforest:dense_forest",
+  "twilightforest:dense_mushroom_forest",
+  "twilightforest:firefly_forest",
+  "twilightforest:forest",
+  "twilightforest:mushroom_forest",
+  "twilightforest:oak_savannah",
+  "twilightforest:spooky_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_box",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/hedge_maze",
+   "offset": [
+    -25,
+    -3,
+    -25
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

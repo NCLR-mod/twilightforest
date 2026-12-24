@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:block_pile",
+ "state_provider": {
+  "id": "twilightforest:dark_log",
+  "properties": {
+   "axis": "y"
+  }
+ }
+}

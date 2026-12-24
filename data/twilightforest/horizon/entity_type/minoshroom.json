@@ -1,0 +1,19 @@
+{
+ "template": "minecraft:piglin_brute",
+ "attributes": {
+  "minecraft:max_health": 120.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:attack_damage": 10.0,
+  "minecraft:armor": 4.0,
+  "minecraft:follow_range": 48.0,
+  "minecraft:scale": 1.0,
+  "minecraft:knockback_resistance": 0.5
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.minoshroom.ambient",
+  "hurt": "twilightforest:entity.twilightforest.minoshroom.hurt",
+  "death": "twilightforest:entity.twilightforest.minoshroom.death"
+ },
+ "texture": "twilightforest:entity/minoshroomtaur",
+ "model": "twilightforest:minoshroom#main"
+}

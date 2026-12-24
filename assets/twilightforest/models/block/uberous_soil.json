@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/template_cube_bottom_top_indented",
+ "textures": {
+  "bottom": "twilightforest:block/uberous_soil",
+  "side": "twilightforest:block/uberous_soil",
+  "top": "twilightforest:block/uberous_soil"
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "#skin",
+  "skin": "minecraft:entity/zombie/zombie",
+  "wax": "minecraft:block/white_concrete",
+  "wick": "minecraft:block/black_wool"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    8,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#skin",
+     "uv": [
+      2.0,
+      2.0,
+      4.0,
+      4.0
+     ]
+    },
+    "east": {
+     "texture": "#skin",
+     "uv": [
+      0.0,
+      2.0,
+      2.0,
+      4.0
+     ]
+    },
+    "south": {
+     "texture": "#skin",
+     "uv": [
+      6.0,
+      2.0,
+      8.0,
+      4.0
+     ]
+    },
+    "west": {
+     "texture": "#skin",
+     "uv": [
+      4.0,
+      2.0,
+      6.0,
+      4.0
+     ]
+    },
+    "up": {
+     "texture": "#skin",
+     "uv": [
+      2.0,
+      0.0,
+      4.0,
+      2.0
+     ]
+    },
+    "down": {
+     "texture": "#skin",
+     "uv": [
+      4.0,
+      0.0,
+      6.0,
+      2.0
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    8,
+    7
+   ],
+   "to": [
+    9,
+    13,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wax",
+     "uv": [
+      6,
+      6,
+      10,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#wax",
+     "uv": [
+      6,
+      6,
+      10,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#wax",
+     "uv": [
+      6,
+      6,
+      10,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#wax",
+     "uv": [
+      6,
+      6,
+      10,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#wax",
+     "uv": [
+      6,
+      6,
+      10,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#wax",
+     "uv": [
+      6,
+      6,
+      10,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.7,
+    13,
+    7.7
+   ],
+   "to": [
+    8.3,
+    14,
+    8.3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wick",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#wick",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#wick",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#wick",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#wick",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#wick",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    25,
+    210,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

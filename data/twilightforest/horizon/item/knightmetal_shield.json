@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:shield",
+ "components": {
+  "minecraft:max_damage": 500
+ },
+ "max_stack_size": 1
+}

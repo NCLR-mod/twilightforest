@@ -1,0 +1,41 @@
+{
+ "template": "minecraft:bookshelf",
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "east",
+    "north",
+    "south",
+    "west"
+   ]
+  },
+  "slot_0_occupied": {
+   "type": "boolean"
+  },
+  "slot_1_occupied": {
+   "type": "boolean"
+  },
+  "slot_2_occupied": {
+   "type": "boolean"
+  },
+  "slot_3_occupied": {
+   "type": "boolean"
+  },
+  "slot_4_occupied": {
+   "type": "boolean"
+  },
+  "slot_5_occupied": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "facing": "east",
+  "slot_0_occupied": "false",
+  "slot_1_occupied": "false",
+  "slot_2_occupied": "false",
+  "slot_3_occupied": "false",
+  "slot_4_occupied": "false",
+  "slot_5_occupied": "false"
+ }
+}

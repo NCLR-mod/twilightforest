@@ -1,0 +1,13 @@
+{
+ "template": "minecraft:parrot",
+ "attributes": {
+  "minecraft:max_health": 6.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:scale": 0.7
+ },
+ "sounds": {
+  "hurt": "twilightforest:entity.twilightforest.tiny_bird.hurt"
+ },
+ "texture": "twilightforest:entity/tinybirdblue",
+ "model": "twilightforest:tiny_bird#main"
+}

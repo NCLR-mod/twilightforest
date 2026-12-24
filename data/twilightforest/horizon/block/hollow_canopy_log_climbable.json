@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:ladder",
+ "state_properties": {
+  "variant": {
+   "type": "enum",
+   "values": [
+    "ladder",
+    "ladder_waterlogged",
+    "vine"
+   ]
+  }
+ },
+ "default_state": {
+  "variant": "ladder"
+ },
+ "item": false,
+ "block_item": "twilightforest:hollow_canopy_log"
+}

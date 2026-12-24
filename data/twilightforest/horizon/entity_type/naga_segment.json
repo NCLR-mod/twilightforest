@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:bat",
+ "attributes": {
+  "minecraft:max_health": 1.0,
+  "minecraft:movement_speed": 0.0,
+  "minecraft:scale": 1.0
+ },
+ "texture": "twilightforest:entity/nagasegment",
+ "model": "twilightforest:naga_segment#main",
+ "fire_immune": true
+}

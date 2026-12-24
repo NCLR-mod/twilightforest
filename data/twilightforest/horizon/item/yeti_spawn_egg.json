@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:yeti"
+  },
+  "minecraft:item_model": "twilightforest:yeti_spawn_egg"
+ }
+}

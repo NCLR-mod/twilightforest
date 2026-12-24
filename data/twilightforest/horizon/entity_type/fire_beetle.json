@@ -1,0 +1,14 @@
+{
+ "template": "minecraft:blaze",
+ "attributes": {
+  "minecraft:max_health": 20.0,
+  "minecraft:movement_speed": 0.25
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.fire_beetle.ambient",
+  "hurt": "twilightforest:entity.twilightforest.fire_beetle.hurt",
+  "death": "twilightforest:entity.twilightforest.fire_beetle.death"
+ },
+ "texture": "twilightforest:entity/firebeetle",
+ "model": "twilightforest:fire_beetle#main"
+}

@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:netherite_helmet",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "twilightforest:fiery"
+  },
+  "minecraft:max_damage": 900
+ },
+ "max_stack_size": 1
+}

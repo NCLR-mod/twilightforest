@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:carminite_ghastling"
+  },
+  "minecraft:item_model": "twilightforest:carminite_ghastling_spawn_egg"
+ }
+}

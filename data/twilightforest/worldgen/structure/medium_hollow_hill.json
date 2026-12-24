@@ -1,0 +1,29 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:clearing",
+  "twilightforest:dense_forest",
+  "twilightforest:dense_mushroom_forest",
+  "twilightforest:firefly_forest",
+  "twilightforest:forest",
+  "twilightforest:mushroom_forest",
+  "twilightforest:oak_savannah",
+  "twilightforest:spooky_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/medium_hollow_hill",
+   "offset": [
+    -34,
+    -1,
+    -34
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

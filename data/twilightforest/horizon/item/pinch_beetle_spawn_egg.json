@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:pinch_beetle"
+  },
+  "minecraft:item_model": "twilightforest:pinch_beetle_spawn_egg"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:iron_golem",
+ "attributes": {
+  "minecraft:max_health": 80.0,
+  "minecraft:movement_speed": 0.22,
+  "minecraft:attack_damage": 10.0,
+  "minecraft:armor": 4.0,
+  "minecraft:follow_range": 48.0,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.troll.ambient",
+  "hurt": "twilightforest:entity.twilightforest.troll.hurt",
+  "death": "twilightforest:entity.twilightforest.troll.death"
+ },
+ "texture": "twilightforest:entity/troll",
+ "model": "twilightforest:troll#main"
+}

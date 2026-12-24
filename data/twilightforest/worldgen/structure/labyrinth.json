@@ -1,0 +1,22 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:swamp"
+ ],
+ "step": "underground_structures",
+ "terrain_adaptation": "bury",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/labyrinth",
+   "offset": [
+    -55,
+    -25,
+    -55
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

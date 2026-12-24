@@ -1,0 +1,12 @@
+{
+ "template": "minecraft:piglin",
+ "attributes": {
+  "minecraft:max_health": 30.0,
+  "minecraft:movement_speed": 0.28,
+  "minecraft:attack_damage": 7.0,
+  "minecraft:armor": 2.0,
+  "minecraft:follow_range": 48.0
+ },
+ "texture": "twilightforest:entity/blockgoblin",
+ "model": "twilightforest:block_chain_goblin#main"
+}

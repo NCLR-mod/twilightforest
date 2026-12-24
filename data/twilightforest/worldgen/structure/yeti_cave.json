@@ -1,0 +1,22 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:snowy_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/yeti_cave",
+   "offset": [
+    -34,
+    -1,
+    -34
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

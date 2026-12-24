@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "twilightforest:block/moonworm",
+  "particle": "twilightforest:block/moonworm"
+ }
+}

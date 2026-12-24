@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:oak_wall_sign",
+ "item": false,
+ "wood_type": "oak",
+ "state_properties": {},
+ "default_state": {}
+}

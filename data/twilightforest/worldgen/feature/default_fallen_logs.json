@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:random_selector",
+ "default": {
+  "feature": "twilightforest:tf_oak_fallen_log",
+  "placement": []
+ },
+ "features": []
+}

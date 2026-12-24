@@ -1,0 +1,25 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:dense_forest",
+  "twilightforest:dark_forest",
+  "twilightforest:spooky_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:feature/graveyard/graveyard",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:tiny_bird"
+  },
+  "minecraft:item_model": "twilightforest:tiny_bird_spawn_egg"
+ }
+}

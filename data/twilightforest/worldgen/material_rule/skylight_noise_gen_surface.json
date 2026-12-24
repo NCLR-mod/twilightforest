@@ -1,0 +1,498 @@
+{
+ "sequence": [
+  {
+   "if_true": {
+    "false_at_and_above": {
+     "above_bottom": 5
+    },
+    "random_name": "minecraft:bedrock_floor",
+    "true_at_and_below": {
+     "above_bottom": 0
+    },
+    "type": "minecraft:vertical_gradient"
+   },
+   "then_run": {
+    "result_state": {
+     "id": "minecraft:bedrock"
+    },
+    "type": "minecraft:block"
+   },
+   "type": "minecraft:condition"
+  },
+  {
+   "if_true": {
+    "biome_is": "twilightforest:highlands",
+    "type": "minecraft:biome"
+   },
+   "then_run": {
+    "if_true": {
+     "add_surface_depth": false,
+     "offset": 0,
+     "secondary_depth_range": 0,
+     "surface_type": "floor",
+     "type": "minecraft:stone_depth"
+    },
+    "then_run": {
+     "sequence": [
+      {
+       "if_true": {
+        "max_threshold": 1.7976931348623157e+308,
+        "min_threshold": 0.2727272727272727,
+        "noise": "minecraft:surface",
+        "type": "minecraft:noise_threshold"
+       },
+       "then_run": {
+        "result_state": {
+         "id": "minecraft:coarse_dirt"
+        },
+        "type": "minecraft:block"
+       },
+       "type": "minecraft:condition"
+      },
+      {
+       "if_true": {
+        "max_threshold": 1.7976931348623157e+308,
+        "min_threshold": -0.2727272727272727,
+        "noise": "minecraft:surface",
+        "type": "minecraft:noise_threshold"
+       },
+       "then_run": {
+        "sequence": [
+         {
+          "if_true": {
+           "add_stone_depth": false,
+           "offset": -1,
+           "surface_depth_multiplier": 0,
+           "type": "minecraft:water"
+          },
+          "then_run": {
+           "result_state": {
+            "id": "minecraft:podzol",
+            "properties": {
+             "snowy": "false"
+            }
+           },
+           "type": "minecraft:block"
+          },
+          "type": "minecraft:condition"
+         },
+         {
+          "result_state": {
+           "id": "minecraft:dirt"
+          },
+          "type": "minecraft:block"
+         }
+        ],
+        "type": "minecraft:sequence"
+       },
+       "type": "minecraft:condition"
+      }
+     ],
+     "type": "minecraft:sequence"
+    },
+    "type": "minecraft:condition"
+   },
+   "type": "minecraft:condition"
+  },
+  {
+   "if_true": {
+    "biome_is": [
+     "twilightforest:thornlands",
+     "twilightforest:final_plateau"
+    ],
+    "type": "minecraft:biome"
+   },
+   "then_run": {
+    "sequence": [
+     {
+      "if_true": {
+       "add_surface_depth": false,
+       "offset": 0,
+       "secondary_depth_range": 0,
+       "surface_type": "floor",
+       "type": "minecraft:stone_depth"
+      },
+      "then_run": {
+       "result_state": {
+        "id": "twilightforest:weathered_deadrock"
+       },
+       "type": "minecraft:block"
+      },
+      "type": "minecraft:condition"
+     },
+     {
+      "if_true": {
+       "add_stone_depth": true,
+       "offset": -6,
+       "surface_depth_multiplier": -1,
+       "type": "minecraft:water"
+      },
+      "then_run": {
+       "if_true": {
+        "add_surface_depth": true,
+        "offset": 0,
+        "secondary_depth_range": 0,
+        "surface_type": "floor",
+        "type": "minecraft:stone_depth"
+       },
+       "then_run": {
+        "result_state": {
+         "id": "twilightforest:cracked_deadrock"
+        },
+        "type": "minecraft:block"
+       },
+       "type": "minecraft:condition"
+      },
+      "type": "minecraft:condition"
+     },
+     {
+      "result_state": {
+       "id": "twilightforest:deadrock"
+      },
+      "type": "minecraft:block"
+     }
+    ],
+    "type": "minecraft:sequence"
+   },
+   "type": "minecraft:condition"
+  },
+  {
+   "if_true": {
+    "biome_is": "twilightforest:snowy_forest",
+    "type": "minecraft:biome"
+   },
+   "then_run": {
+    "sequence": [
+     {
+      "if_true": {
+       "add_surface_depth": false,
+       "offset": 0,
+       "secondary_depth_range": 0,
+       "surface_type": "floor",
+       "type": "minecraft:stone_depth"
+      },
+      "then_run": {
+       "sequence": [
+        {
+         "if_true": {
+          "add_stone_depth": false,
+          "offset": -1,
+          "surface_depth_multiplier": 0,
+          "type": "minecraft:water"
+         },
+         "then_run": {
+          "result_state": {
+           "id": "minecraft:snow_block"
+          },
+          "type": "minecraft:block"
+         },
+         "type": "minecraft:condition"
+        },
+        {
+         "result_state": {
+          "id": "minecraft:dirt"
+         },
+         "type": "minecraft:block"
+        }
+       ],
+       "type": "minecraft:sequence"
+      },
+      "type": "minecraft:condition"
+     },
+     {
+      "if_true": {
+       "add_stone_depth": true,
+       "offset": -6,
+       "surface_depth_multiplier": -1,
+       "type": "minecraft:water"
+      },
+      "then_run": {
+       "if_true": {
+        "add_surface_depth": true,
+        "offset": 0,
+        "secondary_depth_range": 0,
+        "surface_type": "floor",
+        "type": "minecraft:stone_depth"
+       },
+       "then_run": {
+        "result_state": {
+         "id": "minecraft:dirt"
+        },
+        "type": "minecraft:block"
+       },
+       "type": "minecraft:condition"
+      },
+      "type": "minecraft:condition"
+     }
+    ],
+    "type": "minecraft:sequence"
+   },
+   "type": "minecraft:condition"
+  },
+  {
+   "if_true": {
+    "biome_is": "twilightforest:glacier",
+    "type": "minecraft:biome"
+   },
+   "then_run": {
+    "sequence": [
+     {
+      "if_true": {
+       "add_surface_depth": false,
+       "offset": 0,
+       "secondary_depth_range": 0,
+       "surface_type": "floor",
+       "type": "minecraft:stone_depth"
+      },
+      "then_run": {
+       "result_state": {
+        "id": "minecraft:gravel"
+       },
+       "type": "minecraft:block"
+      },
+      "type": "minecraft:condition"
+     },
+     {
+      "if_true": {
+       "add_stone_depth": true,
+       "offset": -6,
+       "surface_depth_multiplier": -1,
+       "type": "minecraft:water"
+      },
+      "then_run": {
+       "if_true": {
+        "add_surface_depth": true,
+        "offset": 0,
+        "secondary_depth_range": 0,
+        "surface_type": "floor",
+        "type": "minecraft:stone_depth"
+       },
+       "then_run": {
+        "result_state": {
+         "id": "minecraft:gravel"
+        },
+        "type": "minecraft:block"
+       },
+       "type": "minecraft:condition"
+      },
+      "type": "minecraft:condition"
+     }
+    ],
+    "type": "minecraft:sequence"
+   },
+   "type": "minecraft:condition"
+  },
+  {
+   "sequence": [
+    {
+     "if_true": {
+      "add_surface_depth": false,
+      "offset": 0,
+      "secondary_depth_range": 0,
+      "surface_type": "floor",
+      "type": "minecraft:stone_depth"
+     },
+     "then_run": {
+      "sequence": [
+       {
+        "if_true": {
+         "biome_is": [
+          "twilightforest:lake",
+          "twilightforest:stream"
+         ],
+         "type": "minecraft:biome"
+        },
+        "then_run": {
+         "sequence": [
+          {
+           "if_true": {
+            "add_surface_depth": false,
+            "offset": 0,
+            "secondary_depth_range": 0,
+            "surface_type": "ceiling",
+            "type": "minecraft:stone_depth"
+           },
+           "then_run": {
+            "result_state": {
+             "id": "minecraft:sandstone"
+            },
+            "type": "minecraft:block"
+           },
+           "type": "minecraft:condition"
+          },
+          {
+           "if_true": {
+            "add_stone_depth": false,
+            "offset": -1,
+            "surface_depth_multiplier": 0,
+            "type": "minecraft:water"
+           },
+           "then_run": {
+            "result_state": {
+             "id": "minecraft:grass_block",
+             "properties": {
+              "snowy": "false"
+             }
+            },
+            "type": "minecraft:block"
+           },
+           "type": "minecraft:condition"
+          },
+          {
+           "result_state": {
+            "id": "minecraft:sand"
+           },
+           "type": "minecraft:block"
+          }
+         ],
+         "type": "minecraft:sequence"
+        },
+        "type": "minecraft:condition"
+       },
+       {
+        "if_true": {
+         "biome_is": [
+          "twilightforest:swamp",
+          "twilightforest:fire_swamp"
+         ],
+         "type": "minecraft:biome"
+        },
+        "then_run": {
+         "sequence": [
+          {
+           "if_true": {
+            "add_stone_depth": false,
+            "offset": -1,
+            "surface_depth_multiplier": 0,
+            "type": "minecraft:water"
+           },
+           "then_run": {
+            "result_state": {
+             "id": "minecraft:grass_block",
+             "properties": {
+              "snowy": "false"
+             }
+            },
+            "type": "minecraft:block"
+           },
+           "type": "minecraft:condition"
+          },
+          {
+           "result_state": {
+            "id": "minecraft:dirt"
+           },
+           "type": "minecraft:block"
+          }
+         ],
+         "type": "minecraft:sequence"
+        },
+        "type": "minecraft:condition"
+       },
+       {
+        "if_true": {
+         "add_stone_depth": false,
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "type": "minecraft:water"
+        },
+        "then_run": {
+         "if_true": {
+          "add_stone_depth": true,
+          "anchor": {
+           "absolute": -4
+          },
+          "surface_depth_multiplier": 1,
+          "type": "minecraft:y_above"
+         },
+         "then_run": {
+          "result_state": {
+           "id": "minecraft:grass_block",
+           "properties": {
+            "snowy": "false"
+           }
+          },
+          "type": "minecraft:block"
+         },
+         "type": "minecraft:condition"
+        },
+        "type": "minecraft:condition"
+       },
+       {
+        "if_true": {
+         "invert": {
+          "add_stone_depth": true,
+          "anchor": {
+           "absolute": -4
+          },
+          "surface_depth_multiplier": 1,
+          "type": "minecraft:y_above"
+         },
+         "type": "minecraft:not"
+        },
+        "then_run": {
+         "if_true": {
+          "invert": {
+           "add_stone_depth": false,
+           "offset": -1,
+           "surface_depth_multiplier": 0,
+           "type": "minecraft:water"
+          },
+          "type": "minecraft:not"
+         },
+         "then_run": {
+          "result_state": {
+           "id": "minecraft:dirt"
+          },
+          "type": "minecraft:block"
+         },
+         "type": "minecraft:condition"
+        },
+        "type": "minecraft:condition"
+       }
+      ],
+      "type": "minecraft:sequence"
+     },
+     "type": "minecraft:condition"
+    },
+    {
+     "if_true": {
+      "add_stone_depth": true,
+      "offset": -6,
+      "surface_depth_multiplier": -1,
+      "type": "minecraft:water"
+     },
+     "then_run": {
+      "if_true": {
+       "add_stone_depth": true,
+       "anchor": {
+        "absolute": -4
+       },
+       "surface_depth_multiplier": 1,
+       "type": "minecraft:y_above"
+      },
+      "then_run": {
+       "if_true": {
+        "add_surface_depth": true,
+        "offset": 0,
+        "secondary_depth_range": 0,
+        "surface_type": "floor",
+        "type": "minecraft:stone_depth"
+       },
+       "then_run": {
+        "result_state": {
+         "id": "minecraft:dirt"
+        },
+        "type": "minecraft:block"
+       },
+       "type": "minecraft:condition"
+      },
+      "type": "minecraft:condition"
+     },
+     "type": "minecraft:condition"
+    }
+   ],
+   "type": "minecraft:sequence"
+  }
+ ],
+ "type": "minecraft:sequence"
+}

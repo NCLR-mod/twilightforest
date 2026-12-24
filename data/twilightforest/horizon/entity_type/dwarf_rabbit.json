@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:rabbit",
+ "attributes": {
+  "minecraft:max_health": 8.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.dwarf_rabbit.ambient",
+  "hurt": "twilightforest:entity.twilightforest.dwarf_rabbit.hurt",
+  "death": "twilightforest:entity.twilightforest.dwarf_rabbit.death"
+ },
+ "texture": "twilightforest:entity/bunnybrown",
+ "model": "twilightforest:dwarf_rabbit#main"
+}

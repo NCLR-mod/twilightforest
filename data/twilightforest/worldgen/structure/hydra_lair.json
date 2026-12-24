@@ -1,0 +1,22 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:fire_swamp"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/hydra_lair",
+   "offset": [
+    -34,
+    -1,
+    -34
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

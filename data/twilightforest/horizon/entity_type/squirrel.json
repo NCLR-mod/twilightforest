@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:ocelot",
+ "attributes": {
+  "minecraft:max_health": 8.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:scale": 0.7
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.squirrel.ambient",
+  "hurt": "twilightforest:entity.twilightforest.squirrel.hurt",
+  "death": "twilightforest:entity.twilightforest.squirrel.death"
+ },
+ "texture": "twilightforest:entity/squirrel2",
+ "model": "twilightforest:squirrel#main"
+}

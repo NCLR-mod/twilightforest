@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:netherite_sword",
+ "components": {
+  "minecraft:max_damage": 900
+ },
+ "max_stack_size": 1
+}

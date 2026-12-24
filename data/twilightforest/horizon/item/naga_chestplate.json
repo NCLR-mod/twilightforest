@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:iron_chestplate",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "chest",
+   "asset_id": "twilightforest:naga_scale"
+  },
+  "minecraft:max_damage": 300
+ },
+ "max_stack_size": 1
+}

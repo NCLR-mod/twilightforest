@@ -1,0 +1,23 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:clearing"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:lich_tower/3x3/water_well",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

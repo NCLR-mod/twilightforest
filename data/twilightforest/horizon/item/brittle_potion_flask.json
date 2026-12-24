@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:potion",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:potion_contents": {
+   "potion": "minecraft:strong_healing"
+  }
+ }
+}

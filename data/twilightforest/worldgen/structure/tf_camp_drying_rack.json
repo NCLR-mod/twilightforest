@@ -1,0 +1,23 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:oak_savannah"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:camp/deco/long_drying_rack",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

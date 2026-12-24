@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:ice_crystal"
+  },
+  "minecraft:item_model": "twilightforest:ice_crystal_spawn_egg"
+ }
+}

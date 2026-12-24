@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:oak_sign",
+ "wall_block": "twilightforest:mining_wall_sign",
+ "wood_type": "oak",
+ "state_properties": {},
+ "default_state": {}
+}

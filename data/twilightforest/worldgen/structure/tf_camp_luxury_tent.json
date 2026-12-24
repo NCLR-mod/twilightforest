@@ -1,0 +1,23 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:dark_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:camp/tent/luxury_tent",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

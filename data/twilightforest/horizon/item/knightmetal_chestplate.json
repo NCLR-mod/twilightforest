@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:netherite_chestplate",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "chest",
+   "asset_id": "twilightforest:knightmetal"
+  },
+  "minecraft:max_damage": 800
+ },
+ "max_stack_size": 1
+}

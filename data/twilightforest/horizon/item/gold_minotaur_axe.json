@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:golden_axe",
+ "components": {
+  "minecraft:max_damage": 200
+ },
+ "max_stack_size": 1
+}

@@ -1,0 +1,42 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "axis": {
+   "type": "enum",
+   "values": [
+    "x",
+    "x_or_y",
+    "y",
+    "y_or_z",
+    "z"
+   ]
+  },
+  "down": {
+   "type": "boolean"
+  },
+  "east": {
+   "type": "boolean"
+  },
+  "north": {
+   "type": "boolean"
+  },
+  "south": {
+   "type": "boolean"
+  },
+  "up": {
+   "type": "boolean"
+  },
+  "west": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "axis": "x",
+  "down": "false",
+  "east": "false",
+  "north": "false",
+  "south": "false",
+  "up": "false",
+  "west": "false"
+ }
+}

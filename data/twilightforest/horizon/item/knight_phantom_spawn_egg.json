@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:knight_phantom"
+  },
+  "minecraft:item_model": "twilightforest:knight_phantom_spawn_egg"
+ }
+}

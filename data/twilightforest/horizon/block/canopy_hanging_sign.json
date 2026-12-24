@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:oak_hanging_sign",
+ "wall_block": "twilightforest:canopy_wall_hanging_sign",
+ "wood_type": "oak",
+ "state_properties": {},
+ "default_state": {}
+}

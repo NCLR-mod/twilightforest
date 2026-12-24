@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:skeleton_druid"
+  },
+  "minecraft:item_model": "twilightforest:skeleton_druid_spawn_egg"
+ }
+}

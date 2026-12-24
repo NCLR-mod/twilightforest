@@ -1,0 +1,70 @@
+{
+ "template": "minecraft:witch",
+ "attributes": {
+  "minecraft:max_health": 200.0,
+  "minecraft:movement_speed": 0.23,
+  "minecraft:attack_damage": 7.0,
+  "minecraft:armor": 4.0,
+  "minecraft:follow_range": 40.0,
+  "minecraft:scale": 1.0,
+  "minecraft:knockback_resistance": 0.75
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.snow_queen.ambient",
+  "hurt": "twilightforest:entity.twilightforest.snow_queen.hurt",
+  "death": "twilightforest:entity.twilightforest.snow_queen.death"
+ },
+ "texture": "twilightforest:entity/snowqueen",
+ "model": "twilightforest:snow_queen#main",
+ "animation": {
+  "parts": [
+   {
+    "name": "right_arm",
+    "axis": "x",
+    "swing": 1.0,
+    "base": 0.0
+   },
+   {
+    "name": "left_arm",
+    "axis": "x",
+    "swing": 1.0,
+    "base": 0.0
+   },
+   {
+    "name": "collar",
+    "axis": "x",
+    "amplitude": 0.03,
+    "frequency": 0.06,
+    "phase": 0.0
+   },
+   {
+    "name": "crown_front_0",
+    "axis": "x",
+    "amplitude": 0.02,
+    "frequency": 0.05,
+    "phase": 0.0
+   },
+   {
+    "name": "crown_front_1",
+    "axis": "x",
+    "amplitude": 0.02,
+    "frequency": 0.05,
+    "phase": 0.4
+   },
+   {
+    "name": "crown_front_2",
+    "axis": "x",
+    "amplitude": 0.02,
+    "frequency": 0.05,
+    "phase": 0.8
+   },
+   {
+    "name": "crown_front_3",
+    "axis": "x",
+    "amplitude": 0.02,
+    "frequency": 0.05,
+    "phase": 1.2000000000000002
+   }
+  ]
+ }
+}

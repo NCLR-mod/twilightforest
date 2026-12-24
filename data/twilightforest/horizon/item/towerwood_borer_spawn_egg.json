@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:towerwood_borer"
+  },
+  "minecraft:item_model": "twilightforest:towerwood_borer_spawn_egg"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:simple_block",
+ "tries": 30,
+ "xz_spread": 6,
+ "y_spread": 3,
+ "to_place": {
+  "id": "twilightforest:fallen_leaves"
+ }
+}

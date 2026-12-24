@@ -1,0 +1,21 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "layers": {
+   "type": "enum",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  }
+ },
+ "default_state": {
+  "layers": "1"
+ }
+}

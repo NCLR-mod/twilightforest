@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:diamond_axe",
+ "components": {
+  "minecraft:max_damage": 600
+ },
+ "max_stack_size": 1
+}

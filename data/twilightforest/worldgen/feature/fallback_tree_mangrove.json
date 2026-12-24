@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:tree",
+ "below_trunk_provider": "minecraft:soil_beneath_tree",
+ "decorators": [],
+ "foliage_placer": {
+  "type": "minecraft:random_spread_foliage_placer",
+  "foliage_height": 2,
+  "leaf_placement_attempts": 70,
+  "offset": 0,
+  "radius": 3
+ },
+ "foliage_provider": {
+  "id": "twilightforest:mangrove_leaves"
+ },
+ "ignore_vines": true,
+ "minimum_size": {
+  "type": "minecraft:two_layers_feature_size"
+ },
+ "trunk_placer": {
+  "type": "minecraft:upwards_branching_trunk_placer",
+  "base_height": 2,
+  "height_rand_a": 1,
+  "height_rand_b": 4,
+  "extra_branch_steps": {
+   "type": "minecraft:uniform",
+   "min_inclusive": 1,
+   "max_inclusive": 4
+  },
+  "extra_branch_length": {
+   "type": "minecraft:uniform",
+   "min_inclusive": 0,
+   "max_inclusive": 1
+  },
+  "place_branch_per_log_probability": 0.5,
+  "can_grow_through": "#minecraft:mangrove_logs_can_grow_through"
+ },
+ "trunk_provider": {
+  "id": "twilightforest:mangrove_log"
+ }
+}

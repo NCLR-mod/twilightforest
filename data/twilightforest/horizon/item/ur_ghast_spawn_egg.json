@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:ur_ghast"
+  },
+  "minecraft:item_model": "twilightforest:ur_ghast_spawn_egg"
+ }
+}

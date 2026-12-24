@@ -1,0 +1,202 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:camp/campfire_south",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/solo_tent",
+   "offset": [
+    12,
+    0,
+    4
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/open_tent",
+   "offset": [
+    -15,
+    0,
+    4
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/luxury_tent",
+   "offset": [
+    0,
+    0,
+    -14
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/duo_tent",
+   "offset": [
+    13,
+    0,
+    -10
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/path/path_2x6",
+   "offset": [
+    4,
+    0,
+    9
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/path/path_2x6",
+   "offset": [
+    -6,
+    0,
+    9
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/path/path_2x7",
+   "offset": [
+    9,
+    0,
+    2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/compost_large",
+   "offset": [
+    17,
+    0,
+    13
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/lumber1",
+   "offset": [
+    -17,
+    0,
+    -6
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/garden_2x4",
+   "offset": [
+    10,
+    0,
+    -16
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/long_drying_rack",
+   "offset": [
+    -11,
+    0,
+    -16
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/pen",
+   "offset": [
+    18,
+    0,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/repair_station",
+   "offset": [
+    6,
+    0,
+    11
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/double_drying_rack",
+   "offset": [
+    -6,
+    0,
+    11
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/berries_staked",
+   "offset": [
+    -17,
+    0,
+    12
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/garden_u",
+   "offset": [
+    -4,
+    0,
+    -21
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:oak_savannah",
+  "twilightforest:clearing",
+  "twilightforest:mushroom_forest",
+  "twilightforest:forest",
+  "twilightforest:firefly_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_box",
+ "spawn_overrides": {}
+}

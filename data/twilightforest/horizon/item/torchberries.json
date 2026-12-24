@@ -1,0 +1,10 @@
+{
+ "template": "minecraft:apple",
+ "components": {
+  "minecraft:food": {
+   "nutrition": 0,
+   "saturation": 0,
+   "can_always_eat": true
+  }
+ }
+}

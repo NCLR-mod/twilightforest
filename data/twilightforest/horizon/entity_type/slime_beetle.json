@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:slime",
+ "attributes": {
+  "minecraft:max_health": 16.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:attack_damage": 3.0,
+  "minecraft:follow_range": 40.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.slime_beetle.ambient",
+  "hurt": "twilightforest:entity.twilightforest.slime_beetle.hurt",
+  "death": "twilightforest:entity.twilightforest.slime_beetle.death"
+ },
+ "texture": "twilightforest:entity/slimebeetle",
+ "model": "twilightforest:slime_beetle#main"
+}

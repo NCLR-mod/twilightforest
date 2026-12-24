@@ -1,0 +1,322 @@
+{
+ "template": "minecraft:ravager",
+ "attributes": {
+  "minecraft:max_health": 360.0,
+  "minecraft:movement_speed": 0.28,
+  "minecraft:attack_damage": 14.0,
+  "minecraft:armor": 8.0,
+  "minecraft:follow_range": 64.0,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.hydra.growl",
+  "hurt": "twilightforest:entity.twilightforest.hydra.hurt",
+  "death": "twilightforest:entity.twilightforest.hydra.death"
+ },
+ "texture": "twilightforest:entity/hydra4",
+ "model": "twilightforest:hydra#main",
+ "animation": {
+  "parts": [
+   {
+    "name": "neck_1a",
+    "axis": "y",
+    "amplitude": 0.05,
+    "frequency": 0.05,
+    "phase": 0.0
+   },
+   {
+    "name": "neck_1a",
+    "axis": "x",
+    "amplitude": 0.025,
+    "frequency": 0.04000000000000001,
+    "phase": 1.5707963267948966
+   },
+   {
+    "name": "neck_1b",
+    "axis": "y",
+    "amplitude": 0.06,
+    "frequency": 0.05,
+    "phase": 0.4
+   },
+   {
+    "name": "neck_1b",
+    "axis": "x",
+    "amplitude": 0.03,
+    "frequency": 0.04000000000000001,
+    "phase": 1.9707963267948965
+   },
+   {
+    "name": "neck_1c",
+    "axis": "y",
+    "amplitude": 0.07,
+    "frequency": 0.05,
+    "phase": 0.8
+   },
+   {
+    "name": "neck_1c",
+    "axis": "x",
+    "amplitude": 0.035,
+    "frequency": 0.04000000000000001,
+    "phase": 2.3707963267948964
+   },
+   {
+    "name": "head_1",
+    "axis": "x",
+    "amplitude": 0.06,
+    "frequency": 0.045,
+    "phase": 1.0471975511965976
+   },
+   {
+    "name": "head_1",
+    "axis": "y",
+    "amplitude": 0.12,
+    "frequency": 0.04,
+    "phase": 0.0
+   },
+   {
+    "name": "jaw_1",
+    "axis": "x",
+    "amplitude": 0.18,
+    "frequency": 0.07,
+    "phase": 3.141592653589793
+   },
+   {
+    "name": "frill_1",
+    "axis": "y",
+    "amplitude": 0.08,
+    "frequency": 0.06,
+    "phase": 1.5707963267948966
+   },
+   {
+    "name": "neck_2a",
+    "axis": "y",
+    "amplitude": 0.05,
+    "frequency": 0.05,
+    "phase": 2.1
+   },
+   {
+    "name": "neck_2a",
+    "axis": "x",
+    "amplitude": 0.025,
+    "frequency": 0.04000000000000001,
+    "phase": 3.6707963267948966
+   },
+   {
+    "name": "neck_2b",
+    "axis": "y",
+    "amplitude": 0.06,
+    "frequency": 0.05,
+    "phase": 2.5
+   },
+   {
+    "name": "neck_2b",
+    "axis": "x",
+    "amplitude": 0.03,
+    "frequency": 0.04000000000000001,
+    "phase": 4.070796326794897
+   },
+   {
+    "name": "neck_2c",
+    "axis": "y",
+    "amplitude": 0.07,
+    "frequency": 0.05,
+    "phase": 2.9000000000000004
+   },
+   {
+    "name": "neck_2c",
+    "axis": "x",
+    "amplitude": 0.035,
+    "frequency": 0.04000000000000001,
+    "phase": 4.470796326794897
+   },
+   {
+    "name": "head_2",
+    "axis": "x",
+    "amplitude": 0.06,
+    "frequency": 0.045,
+    "phase": 3.147197551196598
+   },
+   {
+    "name": "head_2",
+    "axis": "y",
+    "amplitude": 0.12,
+    "frequency": 0.04,
+    "phase": 2.1
+   },
+   {
+    "name": "jaw_2",
+    "axis": "x",
+    "amplitude": 0.18,
+    "frequency": 0.07,
+    "phase": 5.241592653589793
+   },
+   {
+    "name": "frill_2",
+    "axis": "y",
+    "amplitude": 0.08,
+    "frequency": 0.06,
+    "phase": 3.6707963267948966
+   },
+   {
+    "name": "neck_3a",
+    "axis": "y",
+    "amplitude": 0.05,
+    "frequency": 0.05,
+    "phase": 4.2
+   },
+   {
+    "name": "neck_3a",
+    "axis": "x",
+    "amplitude": 0.025,
+    "frequency": 0.04000000000000001,
+    "phase": 5.770796326794897
+   },
+   {
+    "name": "neck_3b",
+    "axis": "y",
+    "amplitude": 0.06,
+    "frequency": 0.05,
+    "phase": 4.6000000000000005
+   },
+   {
+    "name": "neck_3b",
+    "axis": "x",
+    "amplitude": 0.03,
+    "frequency": 0.04000000000000001,
+    "phase": 6.170796326794897
+   },
+   {
+    "name": "neck_3c",
+    "axis": "y",
+    "amplitude": 0.07,
+    "frequency": 0.05,
+    "phase": 5.0
+   },
+   {
+    "name": "neck_3c",
+    "axis": "x",
+    "amplitude": 0.035,
+    "frequency": 0.04000000000000001,
+    "phase": 6.570796326794897
+   },
+   {
+    "name": "head_3",
+    "axis": "x",
+    "amplitude": 0.06,
+    "frequency": 0.045,
+    "phase": 5.247197551196598
+   },
+   {
+    "name": "head_3",
+    "axis": "y",
+    "amplitude": 0.12,
+    "frequency": 0.04,
+    "phase": 4.2
+   },
+   {
+    "name": "jaw_3",
+    "axis": "x",
+    "amplitude": 0.18,
+    "frequency": 0.07,
+    "phase": 7.341592653589793
+   },
+   {
+    "name": "frill_3",
+    "axis": "y",
+    "amplitude": 0.08,
+    "frequency": 0.06,
+    "phase": 5.770796326794897
+   },
+   {
+    "name": "head_1",
+    "axis": "x",
+    "swing": 0.45,
+    "base": 0.0
+   },
+   {
+    "name": "jaw_1",
+    "axis": "x",
+    "swing": 0.5,
+    "base": 0.0
+   },
+   {
+    "name": "neck_1a",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "neck_1b",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "neck_1c",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "head_2",
+    "axis": "x",
+    "swing": 0.45,
+    "base": 0.0
+   },
+   {
+    "name": "jaw_2",
+    "axis": "x",
+    "swing": 0.5,
+    "base": 0.0
+   },
+   {
+    "name": "neck_2a",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "neck_2b",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "neck_2c",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "head_3",
+    "axis": "x",
+    "swing": 0.45,
+    "base": 0.0
+   },
+   {
+    "name": "jaw_3",
+    "axis": "x",
+    "swing": 0.5,
+    "base": 0.0
+   },
+   {
+    "name": "neck_3a",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "neck_3b",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   },
+   {
+    "name": "neck_3c",
+    "axis": "x",
+    "swing": 0.25,
+    "base": 0.0
+   }
+  ]
+ }
+}

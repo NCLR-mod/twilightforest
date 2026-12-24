@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:sheep",
+ "attributes": {
+  "minecraft:max_health": 20.0,
+  "minecraft:movement_speed": 0.25,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.quest_ram.ambient",
+  "hurt": "twilightforest:entity.twilightforest.quest_ram.hurt",
+  "death": "twilightforest:entity.twilightforest.quest_ram.death"
+ },
+ "texture": "twilightforest:entity/questram",
+ "model": "twilightforest:quest_ram#main"
+}

@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:mosquito_swarm"
+  },
+  "minecraft:item_model": "twilightforest:mosquito_swarm_spawn_egg"
+ }
+}

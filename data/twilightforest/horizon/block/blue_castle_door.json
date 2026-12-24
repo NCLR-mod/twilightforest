@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:oak_door",
+ "state_properties": {
+  "vanish": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "vanish": "false"
+ }
+}

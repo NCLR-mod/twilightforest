@@ -1,0 +1,31 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "tf_facing": {
+   "type": "enum",
+   "values": [
+    "down",
+    "east",
+    "north",
+    "south",
+    "up",
+    "west"
+   ]
+  },
+  "facing": {
+   "type": "enum",
+   "values": [
+    "down",
+    "east",
+    "north",
+    "south",
+    "up",
+    "west"
+   ]
+  }
+ },
+ "default_state": {
+  "tf_facing": "down",
+  "facing": "north"
+ }
+}

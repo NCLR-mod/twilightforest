@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:music_disc_cat",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:jukebox_playable": "twilightforest:steps"
+ }
+}

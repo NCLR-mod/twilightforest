@@ -1,0 +1,21 @@
+{
+ "template": "minecraft:ravager",
+ "attributes": {
+  "minecraft:max_health": 120.0,
+  "minecraft:movement_speed": 0.5,
+  "minecraft:attack_damage": 5.0,
+  "minecraft:armor": 6.0,
+  "minecraft:follow_range": 80.0,
+  "minecraft:scale": 1.0,
+  "minecraft:knockback_resistance": 0.25,
+  "minecraft:step_height": 2.0
+ },
+ "sounds": {
+  "hurt": "twilightforest:entity.twilightforest.naga.hurt"
+ },
+ "texture": "twilightforest:entity/nagahead",
+ "model": "twilightforest:naga#main",
+ "animation": {
+  "parts": []
+ }
+}

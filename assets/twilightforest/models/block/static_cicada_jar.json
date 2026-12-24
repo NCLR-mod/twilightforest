@@ -1,0 +1,347 @@
+{
+ "parent": "minecraft:block/block",
+ "elements": [
+  {
+   "faces": {
+    "down": {
+     "cullface": "down",
+     "texture": "#bottom"
+    },
+    "east": {
+     "texture": "#side"
+    },
+    "north": {
+     "texture": "#side"
+    },
+    "south": {
+     "texture": "#side"
+    },
+    "up": {
+     "texture": "#top"
+    },
+    "west": {
+     "texture": "#side"
+    }
+   },
+   "from": [
+    3,
+    0,
+    3
+   ],
+   "to": [
+    13,
+    14,
+    13
+   ]
+  },
+  {
+   "from": [
+    5,
+    12,
+    5
+   ],
+   "to": [
+    11,
+    16,
+    11
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ],
+     "texture": "#end",
+     "cullface": "up"
+    },
+    "down": {
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ],
+     "texture": "#end"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    12,
+    4
+   ],
+   "to": [
+    12,
+    16,
+    5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      0,
+      12,
+      4
+     ],
+     "texture": "#side"
+    },
+    "east": {
+     "uv": [
+      11,
+      0,
+      12,
+      4
+     ],
+     "texture": "#side"
+    },
+    "west": {
+     "uv": [
+      4,
+      0,
+      5,
+      4
+     ],
+     "texture": "#side"
+    },
+    "up": {
+     "uv": [
+      4,
+      0,
+      12,
+      1
+     ],
+     "texture": "#end"
+    },
+    "down": {
+     "uv": [
+      4,
+      0,
+      12,
+      1
+     ],
+     "texture": "#end"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    12,
+    11
+   ],
+   "to": [
+    12,
+    16,
+    12
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      4,
+      0,
+      5,
+      4
+     ],
+     "texture": "#side"
+    },
+    "south": {
+     "uv": [
+      4,
+      0,
+      12,
+      4
+     ],
+     "texture": "#side"
+    },
+    "west": {
+     "uv": [
+      11,
+      0,
+      12,
+      4
+     ],
+     "texture": "#side"
+    },
+    "up": {
+     "uv": [
+      4,
+      0,
+      12,
+      1
+     ],
+     "texture": "#end"
+    },
+    "down": {
+     "uv": [
+      4,
+      0,
+      12,
+      1
+     ],
+     "texture": "#end"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    12,
+    5
+   ],
+   "to": [
+    5,
+    16,
+    11
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5,
+      0,
+      11,
+      4
+     ],
+     "texture": "#side"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      1,
+      11
+     ],
+     "texture": "#end"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      1,
+      11
+     ],
+     "texture": "#end"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    12,
+    5
+   ],
+   "to": [
+    12,
+    16,
+    11
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      5,
+      0,
+      11,
+      4
+     ],
+     "texture": "#side"
+    },
+    "up": {
+     "uv": [
+      15,
+      5,
+      16,
+      11
+     ],
+     "texture": "#end"
+    },
+    "down": {
+     "uv": [
+      15,
+      5,
+      16,
+      11
+     ],
+     "texture": "#end"
+    }
+   }
+  },
+  {
+   "from": [
+    3.5,
+    2,
+    7.8
+   ],
+   "to": [
+    12.5,
+    11,
+    8.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#bug",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#bug",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bug",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#bug",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#bug",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bug",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "textures": {
+  "bottom": "twilightforest:block/jar_bottom",
+  "particle": "twilightforest:block/jar_side",
+  "side": "twilightforest:block/canopy_log",
+  "top": "twilightforest:block/jar_top",
+  "end": "twilightforest:block/cicada_jar_cork",
+  "bug": "twilightforest:block/cicada"
+ }
+}

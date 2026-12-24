@@ -1,0 +1,372 @@
+{
+ "template": "minecraft:ghast",
+ "attributes": {
+  "minecraft:max_health": 250.0,
+  "minecraft:movement_speed": 0.16,
+  "minecraft:follow_range": 128.0,
+  "minecraft:scale": 1.0,
+  "minecraft:knockback_resistance": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.ur_ghast.ambient",
+  "hurt": "twilightforest:entity.twilightforest.ur_ghast.hurt",
+  "death": "twilightforest:entity.twilightforest.ur_ghast.death"
+ },
+ "texture": "twilightforest:entity/towerghast",
+ "model": "twilightforest:ur_ghast#main",
+ "animation": {
+  "parts": [
+   {
+    "name": "tentacle_0",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 1.5707963267948966
+   },
+   {
+    "name": "tentacle_0_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 1.5707963267948966
+   },
+   {
+    "name": "tentacle_0_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 1.5707963267948966
+   },
+   {
+    "name": "tentacle_0_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 1.5707963267948966
+   },
+   {
+    "name": "tentacle_0",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 0.0
+   },
+   {
+    "name": "tentacle_1",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 3.0715463267948966
+   },
+   {
+    "name": "tentacle_1_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 3.5710463267948964
+   },
+   {
+    "name": "tentacle_1_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 4.070546326794897
+   },
+   {
+    "name": "tentacle_1_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 4.5700463267948965
+   },
+   {
+    "name": "tentacle_1",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 1.3499999999999999
+   },
+   {
+    "name": "tentacle_2",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 4.572296326794897
+   },
+   {
+    "name": "tentacle_2_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 5.571296326794896
+   },
+   {
+    "name": "tentacle_2_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 6.570296326794897
+   },
+   {
+    "name": "tentacle_2_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 7.5692963267948965
+   },
+   {
+    "name": "tentacle_2",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 2.6999999999999997
+   },
+   {
+    "name": "tentacle_3",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 6.073046326794897
+   },
+   {
+    "name": "tentacle_3_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 7.571546326794897
+   },
+   {
+    "name": "tentacle_3_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 9.070046326794897
+   },
+   {
+    "name": "tentacle_3_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 10.568546326794896
+   },
+   {
+    "name": "tentacle_3",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 4.05
+   },
+   {
+    "name": "tentacle_4",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 7.573796326794897
+   },
+   {
+    "name": "tentacle_4_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 9.571796326794896
+   },
+   {
+    "name": "tentacle_4_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 11.569796326794897
+   },
+   {
+    "name": "tentacle_4_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 13.567796326794896
+   },
+   {
+    "name": "tentacle_4",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 5.3999999999999995
+   },
+   {
+    "name": "tentacle_5",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 9.074546326794897
+   },
+   {
+    "name": "tentacle_5_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 11.572046326794897
+   },
+   {
+    "name": "tentacle_5_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 14.069546326794896
+   },
+   {
+    "name": "tentacle_5_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 16.567046326794895
+   },
+   {
+    "name": "tentacle_5",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 6.75
+   },
+   {
+    "name": "tentacle_6",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 10.575296326794897
+   },
+   {
+    "name": "tentacle_6_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 13.572296326794897
+   },
+   {
+    "name": "tentacle_6_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 16.5692963267949
+   },
+   {
+    "name": "tentacle_6_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 19.566296326794898
+   },
+   {
+    "name": "tentacle_6",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 8.1
+   },
+   {
+    "name": "tentacle_7",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 12.076046326794897
+   },
+   {
+    "name": "tentacle_7_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 15.572546326794896
+   },
+   {
+    "name": "tentacle_7_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 19.069046326794897
+   },
+   {
+    "name": "tentacle_7_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 22.565546326794895
+   },
+   {
+    "name": "tentacle_7",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 9.45
+   },
+   {
+    "name": "tentacle_8",
+    "axis": "x",
+    "base": 0.2,
+    "amplitude": 0.15,
+    "frequency": 0.16675,
+    "phase": 13.576796326794897
+   },
+   {
+    "name": "tentacle_8_extension",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.2,
+    "frequency": 0.22225,
+    "phase": 17.572796326794894
+   },
+   {
+    "name": "tentacle_8_extension_2",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.25,
+    "frequency": 0.27775,
+    "phase": 21.568796326794896
+   },
+   {
+    "name": "tentacle_8_tip",
+    "axis": "x",
+    "base": 0.1,
+    "amplitude": 0.3,
+    "frequency": 0.33325,
+    "phase": 25.564796326794898
+   },
+   {
+    "name": "tentacle_8",
+    "axis": "y",
+    "amplitude": 0.4,
+    "frequency": 0.15,
+    "phase": 10.799999999999999
+   }
+  ]
+ }
+}

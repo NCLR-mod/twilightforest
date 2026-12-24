@@ -1,0 +1,29 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/naga_courtyard",
+   "offset": [
+    -44,
+    0,
+    -44
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:clearing",
+  "twilightforest:dense_forest",
+  "twilightforest:dense_mushroom_forest",
+  "twilightforest:firefly_forest",
+  "twilightforest:forest",
+  "twilightforest:mushroom_forest",
+  "twilightforest:oak_savannah",
+  "twilightforest:spooky_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {}
+}

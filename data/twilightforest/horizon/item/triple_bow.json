@@ -1,0 +1,8 @@
+{
+ "template": "minecraft:bow",
+ "components": {
+  "minecraft:max_damage": 500,
+  "horizon:bow": true
+ },
+ "max_stack_size": 1
+}

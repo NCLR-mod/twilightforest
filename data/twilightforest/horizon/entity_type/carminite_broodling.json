@@ -1,0 +1,14 @@
+{
+ "template": "minecraft:cave_spider",
+ "attributes": {
+  "minecraft:max_health": 8.0,
+  "minecraft:movement_speed": 0.35
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.carminite_broodling.ambient",
+  "hurt": "twilightforest:entity.twilightforest.carminite_broodling.hurt",
+  "death": "twilightforest:entity.twilightforest.carminite_broodling.death"
+ },
+ "texture": "twilightforest:entity/towerbroodling",
+ "model": "twilightforest:carminite_broodling#main"
+}

@@ -1,0 +1,49 @@
+{
+ "template": "minecraft:skeleton",
+ "attributes": {
+  "minecraft:max_health": 100.0,
+  "minecraft:movement_speed": 0.45,
+  "minecraft:attack_damage": 3.0,
+  "minecraft:armor": 4.0,
+  "minecraft:follow_range": 35.0,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.lich.ambient",
+  "hurt": "twilightforest:entity.twilightforest.lich.hurt",
+  "death": "twilightforest:entity.twilightforest.lich.death"
+ },
+ "texture": "twilightforest:entity/twilightlich64",
+ "model": "twilightforest:lich#main",
+ "fire_immune": true,
+ "animation": {
+  "parts": [
+   {
+    "name": "right_arm",
+    "axis": "x",
+    "swing": 1.2,
+    "base": 0.0
+   },
+   {
+    "name": "left_arm",
+    "axis": "x",
+    "swing": 1.2,
+    "base": 0.0
+   },
+   {
+    "name": "cloak",
+    "axis": "x",
+    "amplitude": 0.04,
+    "frequency": 0.08,
+    "phase": 0.0
+   },
+   {
+    "prefix": "collar",
+    "axis": "x",
+    "amplitude": 0.03,
+    "frequency": 0.08,
+    "phase": 0.5
+   }
+  ]
+ }
+}

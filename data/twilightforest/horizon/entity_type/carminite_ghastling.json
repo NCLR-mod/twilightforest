@@ -1,0 +1,14 @@
+{
+ "template": "minecraft:ghast",
+ "attributes": {
+  "minecraft:max_health": 30.0,
+  "minecraft:movement_speed": 0.2
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.carminite_ghastling.ambient",
+  "hurt": "twilightforest:entity.twilightforest.carminite_ghastling.hurt",
+  "death": "twilightforest:entity.twilightforest.carminite_ghastling.death"
+ },
+ "texture": "twilightforest:entity/towerghast",
+ "model": "twilightforest:carminite_ghastling#main"
+}

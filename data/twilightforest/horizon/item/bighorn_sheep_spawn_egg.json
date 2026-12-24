@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:bighorn_sheep"
+  },
+  "minecraft:item_model": "twilightforest:bighorn_sheep_spawn_egg"
+ }
+}

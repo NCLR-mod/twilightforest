@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:flower_banner_pattern",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:provides_banner_patterns": "#twilightforest:pattern_item/ur_ghast"
+ }
+}

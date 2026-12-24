@@ -1,0 +1,36 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:feature/well/simple_well_bottom",
+   "offset": [
+    0,
+    -20,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:feature/well/simple_well_top",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:clearing",
+  "twilightforest:oak_savannah",
+  "twilightforest:dense_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {}
+}

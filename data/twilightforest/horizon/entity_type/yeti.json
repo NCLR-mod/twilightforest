@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:iron_golem",
+ "attributes": {
+  "minecraft:max_health": 60.0,
+  "minecraft:movement_speed": 0.24,
+  "minecraft:attack_damage": 8.0,
+  "minecraft:armor": 2.0,
+  "minecraft:follow_range": 48.0,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.yeti.growl",
+  "hurt": "twilightforest:entity.twilightforest.yeti.hurt",
+  "death": "twilightforest:entity.twilightforest.yeti.death"
+ },
+ "texture": "twilightforest:entity/yeti2",
+ "model": "twilightforest:yeti#main"
+}

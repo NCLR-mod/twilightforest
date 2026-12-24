@@ -1,0 +1,19 @@
+{
+ "template": "minecraft:iron_golem",
+ "attributes": {
+  "minecraft:max_health": 200.0,
+  "minecraft:movement_speed": 0.38,
+  "minecraft:attack_damage": 1.0,
+  "minecraft:armor": 8.0,
+  "minecraft:follow_range": 40.0,
+  "minecraft:scale": 1.0,
+  "minecraft:knockback_resistance": 0.5
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.alpha_yeti.growl",
+  "hurt": "twilightforest:entity.twilightforest.alpha_yeti.hurt",
+  "death": "twilightforest:entity.twilightforest.alpha_yeti.death"
+ },
+ "texture": "twilightforest:entity/yetialpha",
+ "model": "twilightforest:alpha_yeti#main"
+}

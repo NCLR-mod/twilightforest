@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:apple",
+ "components": {
+  "minecraft:food": {
+   "nutrition": 8,
+   "saturation": 9.6,
+   "can_always_eat": true
+  },
+  "minecraft:use_remainder": {
+   "id": "minecraft:bowl",
+   "count": 1
+  }
+ },
+ "max_stack_size": 1
+}

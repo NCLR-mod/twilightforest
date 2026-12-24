@@ -1,0 +1,27 @@
+{
+ "template": "minecraft:lily_pad",
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "east",
+    "north",
+    "south",
+    "west"
+   ]
+  },
+  "piece": {
+   "type": "enum",
+   "values": [
+    "ne",
+    "nw",
+    "se",
+    "sw"
+   ]
+  }
+ },
+ "default_state": {
+  "facing": "east",
+  "piece": "ne"
+ }
+}

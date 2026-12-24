@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:lich"
+  },
+  "minecraft:item_model": "twilightforest:lich_spawn_egg"
+ }
+}

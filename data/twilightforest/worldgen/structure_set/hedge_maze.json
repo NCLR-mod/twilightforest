@@ -1,0 +1,20 @@
+{
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 40,
+  "separation": 8,
+  "salt": 33985,
+  "spread_type": "linear",
+  "locate_offset": [
+   0,
+   0,
+   0
+  ]
+ },
+ "structures": [
+  {
+   "structure": "twilightforest:hedge_maze",
+   "weight": 1
+  }
+ ]
+}

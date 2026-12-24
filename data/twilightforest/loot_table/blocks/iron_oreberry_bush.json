@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"entries":[{"type":"minecraft:loot_table","value":"twilightforest:blocks/iron_oreberry_bush_berries"}],"rolls":1.0},{"entries":[{"type":"minecraft:item","name":"twilightforest:iron_oreberry_bush"}],"rolls":1.0}],"random_sequence":"twilightforest:blocks/iron_oreberry_bush"}

@@ -1,0 +1,28 @@
+{
+ "template": "minecraft:iron_bars",
+ "state_properties": {
+  "x": {
+   "type": "enum",
+   "values": [
+    "true"
+   ]
+  },
+  "y": {
+   "type": "enum",
+   "values": [
+    "true"
+   ]
+  },
+  "z": {
+   "type": "enum",
+   "values": [
+    "true"
+   ]
+  }
+ },
+ "default_state": {
+  "x": "true",
+  "y": "true",
+  "z": "true"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:redcap"
+  },
+  "minecraft:item_model": "twilightforest:redcap_spawn_egg"
+ }
+}

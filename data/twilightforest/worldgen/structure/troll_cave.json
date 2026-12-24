@@ -1,0 +1,22 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:highlands"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/troll_cave",
+   "offset": [
+    -15,
+    -9,
+    -15
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

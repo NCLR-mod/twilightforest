@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:hostile_wolf"
+  },
+  "minecraft:item_model": "twilightforest:hostile_wolf_spawn_egg"
+ }
+}

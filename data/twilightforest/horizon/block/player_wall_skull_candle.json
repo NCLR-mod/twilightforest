@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:torch",
+ "state_properties": {},
+ "default_state": {},
+ "item": false,
+ "block_item": "twilightforest:player_skull_candle"
+}

@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:netherite_leggings",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "twilightforest:fiery"
+  },
+  "minecraft:max_damage": 900
+ },
+ "max_stack_size": 1
+}

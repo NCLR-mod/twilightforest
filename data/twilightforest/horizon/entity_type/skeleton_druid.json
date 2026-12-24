@@ -1,0 +1,17 @@
+{
+ "template": "minecraft:skeleton",
+ "attributes": {
+  "minecraft:max_health": 30.0,
+  "minecraft:movement_speed": 0.25,
+  "minecraft:attack_damage": 5.0,
+  "minecraft:follow_range": 48.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.skeleton_druid.ambient",
+  "hurt": "twilightforest:entity.twilightforest.skeleton_druid.hurt",
+  "death": "twilightforest:entity.twilightforest.skeleton_druid.death"
+ },
+ "texture": "twilightforest:entity/skeletondruid",
+ "fire_immune": true,
+ "model": "twilightforest:skeleton_druid#main"
+}

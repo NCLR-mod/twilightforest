@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:snow_golem",
+ "attributes": {
+  "minecraft:max_health": 16.0,
+  "minecraft:movement_speed": 0.2
+ },
+ "texture": "twilightforest:entity/icecrystal",
+ "model": "twilightforest:ice_crystal#main"
+}

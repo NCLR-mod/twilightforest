@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:cow",
+ "attributes": {
+  "minecraft:max_health": 16.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.deer.ambient",
+  "hurt": "twilightforest:entity.twilightforest.deer.hurt",
+  "death": "twilightforest:entity.twilightforest.deer.death"
+ },
+ "texture": "twilightforest:entity/wilddeer",
+ "model": "twilightforest:deer#main"
+}

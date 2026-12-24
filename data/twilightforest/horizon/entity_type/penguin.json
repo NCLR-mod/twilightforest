@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:chicken",
+ "attributes": {
+  "minecraft:max_health": 10.0,
+  "minecraft:movement_speed": 0.2,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.penguin.ambient",
+  "hurt": "twilightforest:entity.twilightforest.penguin.hurt",
+  "death": "twilightforest:entity.twilightforest.penguin.death"
+ },
+ "texture": "twilightforest:entity/penguin",
+ "model": "twilightforest:penguin#main"
+}

@@ -1,0 +1,17 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "state": {
+   "type": "enum",
+   "values": [
+    "flame",
+    "idle",
+    "popping",
+    "timeout"
+   ]
+  }
+ },
+ "default_state": {
+  "state": "flame"
+ }
+}

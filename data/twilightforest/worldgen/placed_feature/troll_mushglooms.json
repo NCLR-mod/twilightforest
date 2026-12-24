@@ -1,0 +1,28 @@
+{
+ "feature": "twilightforest:troll_mushglooms",
+ "placement": [
+  {
+   "type": "minecraft:heightmap",
+   "heightmap": "WORLD_SURFACE_WG"
+  },
+  {
+   "type": "minecraft:height_range",
+   "height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": {
+     "absolute": 15
+    },
+    "min_inclusive": {
+     "above_bottom": 0
+    }
+   }
+  },
+  {
+   "type": "minecraft:count",
+   "count": 3
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

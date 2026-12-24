@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:structure_void",
+ "properties": {
+  "hardness": -1.0,
+  "occludes": false,
+  "render_shape": "MODEL",
+  "push_reaction": "IMMOVEABLE"
+ },
+ "item": false,
+ "state_properties": {
+  "is_one_way": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "is_one_way": "false"
+ }
+}

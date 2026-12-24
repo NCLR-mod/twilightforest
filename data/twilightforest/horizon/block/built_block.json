@@ -1,0 +1,12 @@
+{
+ "template": "minecraft:glass",
+ "state_properties": {
+  "active": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "active": "false"
+ },
+ "item": false
+}

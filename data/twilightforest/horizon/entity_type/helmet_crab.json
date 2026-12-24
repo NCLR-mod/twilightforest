@@ -1,0 +1,14 @@
+{
+ "template": "minecraft:turtle",
+ "attributes": {
+  "minecraft:max_health": 30.0,
+  "minecraft:movement_speed": 0.2
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.helmet_crab.ambient",
+  "hurt": "twilightforest:entity.twilightforest.helmet_crab.hurt",
+  "death": "twilightforest:entity.twilightforest.helmet_crab.death"
+ },
+ "texture": "twilightforest:entity/helmetcrab",
+ "model": "twilightforest:helmet_crab#main"
+}

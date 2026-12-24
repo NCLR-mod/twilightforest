@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:giant_miner"
+  },
+  "minecraft:item_model": "twilightforest:giant_miner_spawn_egg"
+ }
+}

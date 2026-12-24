@@ -1,0 +1,28 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "variant": {
+   "type": "enum",
+   "values": [
+    "empty",
+    "moss",
+    "moss_and_grass",
+    "snow",
+    "waterlogged"
+   ]
+  },
+  "axis": {
+   "type": "enum",
+   "values": [
+    "x",
+    "z"
+   ]
+  }
+ },
+ "default_state": {
+  "variant": "empty",
+  "axis": "x"
+ },
+ "item": false,
+ "block_item": "twilightforest:hollow_oak_log"
+}

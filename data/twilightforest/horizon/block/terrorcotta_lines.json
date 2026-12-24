@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "rotated": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "rotated": "false"
+ }
+}

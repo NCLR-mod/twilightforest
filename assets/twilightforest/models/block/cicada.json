@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "twilightforest:block/cicada",
+  "particle": "twilightforest:block/cicada"
+ }
+}

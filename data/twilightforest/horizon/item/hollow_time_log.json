@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:oak_log",
+ "block": "twilightforest:hollow_time_log_horizontal",
+ "components": {
+  "minecraft:item_model": "twilightforest:hollow_time_log"
+ }
+}

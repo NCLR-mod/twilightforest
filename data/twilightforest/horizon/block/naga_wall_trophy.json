@@ -1,0 +1,1 @@
+{"template":"minecraft:stone","state_properties":{"facing":{"type":"enum","values":["north","south","west","east"]}},"default_state":{"facing":"north"},"item":false,"block_item":"twilightforest:naga_trophy","properties":{"occludes":false}}

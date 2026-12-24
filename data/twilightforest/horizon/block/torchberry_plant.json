@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "has_torchberries": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "has_torchberries": "false"
+ }
+}

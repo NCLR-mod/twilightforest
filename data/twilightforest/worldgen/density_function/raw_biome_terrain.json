@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:clamp",
+ "min": -31.0,
+ "max": 64.0,
+ "input": {
+  "type": "minecraft:add",
+  "left": 60.0,
+  "right": {
+   "type": "minecraft:mul",
+   "left": 10.0,
+   "right": {
+    "type": "minecraft:old_blended_noise",
+    "xz_scale": 0.25,
+    "y_scale": 0.125,
+    "xz_factor": 80.0,
+    "y_factor": 160.0,
+    "smear_scale_multiplier": 8.0
+   }
+  }
+ }
+}

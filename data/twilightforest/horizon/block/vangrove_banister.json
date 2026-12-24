@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:oak_fence",
+ "state_properties": {
+  "extended": {
+   "type": "boolean"
+  },
+  "facing": {
+   "type": "enum",
+   "values": [
+    "east",
+    "north",
+    "south",
+    "west"
+   ]
+  },
+  "shape": {
+   "type": "enum",
+   "values": [
+    "connected",
+    "short",
+    "tall"
+   ]
+  }
+ },
+ "default_state": {
+  "extended": "false",
+  "facing": "east",
+  "shape": "connected"
+ }
+}

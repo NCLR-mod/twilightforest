@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:pig_spawn_egg",
+ "components": {
+  "minecraft:entity_data": {
+   "id": "twilightforest:king_spider"
+  },
+  "minecraft:item_model": "twilightforest:king_spider_spawn_egg"
+ }
+}

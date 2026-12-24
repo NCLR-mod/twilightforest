@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:filled_map",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:map_id": 9103
+ }
+}

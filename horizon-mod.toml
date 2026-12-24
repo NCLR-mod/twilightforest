@@ -1,0 +1,17 @@
+id = "twilightforest"
+name = "The Twilight Forest"
+version = "0.8.1"
+description = "A realm basked in mystery and eerie twilight; venture through the forest and face its bosses. (Horizon port)"
+authors = ["Benimatic", "TeamTwilight", "Horizon port"]
+license = "LGPL-2.1-only"
+license_url = "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+# One hook or host call may run up to 8 s: heavy imports decode on the interpreter.
+wasm_call_budget_ms = 8000
+
+[wasm]
+sha512 = "e6adfe2fa23873a7b41974d137f73e9a4dd36661de8e148b5daab06119313daa34903c1a1ffcb08e240289f9d5d824aa22eebb2d063244221c0310477f8bcf6f"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

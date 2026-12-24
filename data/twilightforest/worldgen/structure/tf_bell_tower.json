@@ -1,0 +1,23 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:final_plateau",
+  "twilightforest:highlands"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:final_castle/temp/bell_tower",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

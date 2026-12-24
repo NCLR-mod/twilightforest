@@ -1,0 +1,20 @@
+{
+ "template": "minecraft:potion",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:potion_contents": {
+   "custom_effects": [
+    {
+     "id": "minecraft:regeneration",
+     "duration": 400,
+     "amplifier": 1
+    },
+    {
+     "id": "minecraft:resistance",
+     "duration": 400,
+     "amplifier": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:sheep",
+ "attributes": {
+  "minecraft:max_health": 14.0,
+  "minecraft:movement_speed": 0.22,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.bighorn_sheep.ambient",
+  "hurt": "twilightforest:entity.twilightforest.bighorn_sheep.hurt",
+  "death": "twilightforest:entity.twilightforest.bighorn_sheep.death"
+ },
+ "texture": "twilightforest:entity/bighorn_wool",
+ "model": "twilightforest:bighorn_sheep#main"
+}

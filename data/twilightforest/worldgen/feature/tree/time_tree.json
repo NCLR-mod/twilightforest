@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:tree",
+ "trunk_provider": {
+  "id": "twilightforest:time_wood"
+ },
+ "foliage_provider": {
+  "id": "twilightforest:time_leaves"
+ },
+ "minimum_size": {
+  "type": "minecraft:two_layers_feature_size"
+ },
+ "decorators": [],
+ "below_trunk_provider": "minecraft:soil_beneath_tree",
+ "trunk_placer": {
+  "type": "minecraft:straight_trunk_placer",
+  "base_height": 5,
+  "height_rand_a": 2,
+  "height_rand_b": 0
+ },
+ "foliage_placer": {
+  "type": "minecraft:blob_foliage_placer",
+  "height": 3,
+  "offset": 0,
+  "radius": 2
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:quest_grove",
+   "offset": [
+    -13,
+    0,
+    -13
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/quest_markers",
+   "offset": [
+    -13,
+    0,
+    -13
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:enchanted_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {}
+}

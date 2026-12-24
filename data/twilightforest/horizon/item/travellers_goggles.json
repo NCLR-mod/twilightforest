@@ -1,0 +1,9 @@
+{
+  "components": {
+    "minecraft:equippable": {
+      "slot": "head"
+    }
+  },
+  "max_stack_size": 1,
+  "template": "minecraft:stick"
+}

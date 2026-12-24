@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:vex",
+ "attributes": {
+  "minecraft:max_health": 20.0,
+  "minecraft:movement_speed": 0.26
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.wraith.ambient",
+  "hurt": "twilightforest:entity.twilightforest.wraith.hurt",
+  "death": "twilightforest:entity.twilightforest.wraith.death"
+ },
+ "texture": "twilightforest:entity/wraith",
+ "fire_immune": true,
+ "model": "twilightforest:wraith#main"
+}

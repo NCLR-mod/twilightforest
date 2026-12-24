@@ -1,0 +1,9 @@
+{
+  "components": {
+    "minecraft:equippable": {
+      "slot": "legs"
+    }
+  },
+  "max_stack_size": 1,
+  "template": "minecraft:stick"
+}

@@ -1,0 +1,19 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "multilogged": {
+   "type": "enum",
+   "values": [
+    "air",
+    "basalt",
+    "lava",
+    "obsidian",
+    "stone",
+    "water"
+   ]
+  }
+ },
+ "default_state": {
+  "multilogged": "air"
+ }
+}

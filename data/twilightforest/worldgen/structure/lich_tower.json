@@ -1,0 +1,2162 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:lich_tower/tower_base",
+   "offset": [
+    -12,
+    0,
+    -12
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_foyer",
+   "offset": [
+    -14,
+    0,
+    10
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    12,
+    -12
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    17,
+    12
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    22,
+    12
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    27,
+    -12
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    32,
+    -12
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    37,
+    12
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    42,
+    12
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    47,
+    -12
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    52,
+    -12
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    57,
+    12
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    62,
+    12
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    67,
+    -12
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    72,
+    -12
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    -12,
+    77,
+    12
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_slice",
+   "offset": [
+    12,
+    82,
+    12
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_boss_room",
+   "offset": [
+    15,
+    87,
+    -15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_boss_boundary",
+   "offset": [
+    15,
+    87,
+    -15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/tower_boss_roof",
+   "offset": [
+    17,
+    99,
+    -17
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/room_bridge_5",
+   "offset": [
+    -2,
+    59,
+    -14
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/tiered_library",
+   "offset": [
+    -5,
+    59,
+    -23
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/beard_flat",
+   "offset": [
+    -5,
+    58,
+    -23
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/flat_roof",
+   "offset": [
+    -5,
+    72,
+    -23
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/room_bridge_5",
+   "offset": [
+    14,
+    53,
+    0
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/classic_library",
+   "offset": [
+    23,
+    53,
+    -3
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/beard_flat",
+   "offset": [
+    23,
+    52,
+    -3
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/flat_roof",
+   "offset": [
+    23,
+    61,
+    -3
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/room_bridge_5",
+   "offset": [
+    0,
+    58,
+    14
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/center_decor",
+   "offset": [
+    3,
+    58,
+    23
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/beard_flat",
+   "offset": [
+    3,
+    57,
+    23
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/flat_roof",
+   "offset": [
+    3,
+    67,
+    23
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/room_bridge_5",
+   "offset": [
+    -14,
+    53,
+    0
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/tiered_study",
+   "offset": [
+    -23,
+    53,
+    3
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/beard_flat",
+   "offset": [
+    -23,
+    52,
+    3
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:lich_tower/9x9/flat_roof",
+   "offset": [
+    -23,
+    73,
+    3
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/lich_passage",
+   "offset": [
+    -1,
+    60,
+    -15
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/lich_passage",
+   "offset": [
+    15,
+    54,
+    1
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/lich_passage",
+   "offset": [
+    -1,
+    59,
+    15
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/lich_passage",
+   "offset": [
+    -15,
+    54,
+    -1
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:clearing",
+  "twilightforest:dense_forest",
+  "twilightforest:dense_mushroom_forest",
+  "twilightforest:firefly_forest",
+  "twilightforest:forest",
+  "twilightforest:mushroom_forest",
+  "twilightforest:oak_savannah",
+  "twilightforest:spooky_forest"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "segment_variants": [
+  [
+   {
+    "template": "twilightforest:lich_tower/tower_base",
+    "offset": [
+     -12,
+     0,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_foyer",
+    "offset": [
+     -14,
+     0,
+     10
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     12,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     17,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     22,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     27,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     32,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     37,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     42,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     47,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     52,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     57,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     62,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     67,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_room",
+    "offset": [
+     -15,
+     72,
+     -15
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_boundary",
+    "offset": [
+     -15,
+     72,
+     -15
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_roof",
+    "offset": [
+     -17,
+     84,
+     -17
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -2,
+     49,
+     -14
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_library",
+    "offset": [
+     -5,
+     49,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -5,
+     48,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -5,
+     62,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     14,
+     53,
+     0
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/classic_library",
+    "offset": [
+     23,
+     53,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     23,
+     52,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     23,
+     61,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     0,
+     48,
+     14
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/center_decor",
+    "offset": [
+     3,
+     48,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     3,
+     47,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     3,
+     57,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -14,
+     53,
+     0
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_study",
+    "offset": [
+     -23,
+     53,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -23,
+     52,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -23,
+     73,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     50,
+     -15
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     15,
+     54,
+     1
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     49,
+     15
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -15,
+     54,
+     -1
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   }
+  ],
+  [
+   {
+    "template": "twilightforest:lich_tower/tower_base",
+    "offset": [
+     -12,
+     0,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_foyer",
+    "offset": [
+     -14,
+     0,
+     10
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     12,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     17,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     22,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     27,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     32,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     37,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     42,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     47,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     52,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     57,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     62,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     67,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     72,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_room",
+    "offset": [
+     -15,
+     77,
+     15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_boundary",
+    "offset": [
+     -15,
+     77,
+     15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_roof",
+    "offset": [
+     -17,
+     89,
+     17
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -2,
+     49,
+     -14
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_library",
+    "offset": [
+     -5,
+     49,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -5,
+     48,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -5,
+     62,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     14,
+     53,
+     0
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/classic_library",
+    "offset": [
+     23,
+     53,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     23,
+     52,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     23,
+     61,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     0,
+     48,
+     14
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/center_decor",
+    "offset": [
+     3,
+     48,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     3,
+     47,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     3,
+     57,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -14,
+     53,
+     0
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_study",
+    "offset": [
+     -23,
+     53,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -23,
+     52,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -23,
+     73,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     50,
+     -15
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     15,
+     54,
+     1
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     49,
+     15
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -15,
+     54,
+     -1
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   }
+  ],
+  [
+   {
+    "template": "twilightforest:lich_tower/tower_base",
+    "offset": [
+     -12,
+     0,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_foyer",
+    "offset": [
+     -14,
+     0,
+     10
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     12,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     17,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     22,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     27,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     32,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     37,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     42,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     47,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     52,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     57,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     62,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     67,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     72,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     77,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_room",
+    "offset": [
+     15,
+     82,
+     15
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_boundary",
+    "offset": [
+     15,
+     82,
+     15
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_roof",
+    "offset": [
+     17,
+     94,
+     17
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -2,
+     59,
+     -14
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_library",
+    "offset": [
+     -5,
+     59,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -5,
+     58,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -5,
+     72,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     14,
+     53,
+     0
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/classic_library",
+    "offset": [
+     23,
+     53,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     23,
+     52,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     23,
+     61,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     0,
+     58,
+     14
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/center_decor",
+    "offset": [
+     3,
+     58,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     3,
+     57,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     3,
+     67,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -14,
+     53,
+     0
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_study",
+    "offset": [
+     -23,
+     53,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -23,
+     52,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -23,
+     73,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     60,
+     -15
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     15,
+     54,
+     1
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     59,
+     15
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -15,
+     54,
+     -1
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   }
+  ],
+  [
+   {
+    "template": "twilightforest:lich_tower/tower_base",
+    "offset": [
+     -12,
+     0,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_foyer",
+    "offset": [
+     -14,
+     0,
+     10
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     12,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     17,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     22,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     27,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     32,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     37,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     42,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     47,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     52,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     57,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     62,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     67,
+     -12
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     72,
+     -12
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     -12,
+     77,
+     12
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_slice",
+    "offset": [
+     12,
+     82,
+     12
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_room",
+    "offset": [
+     15,
+     87,
+     -15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_boundary",
+    "offset": [
+     15,
+     87,
+     -15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/tower_boss_roof",
+    "offset": [
+     17,
+     99,
+     -17
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -2,
+     59,
+     -14
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_library",
+    "offset": [
+     -5,
+     59,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -5,
+     58,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -5,
+     72,
+     -23
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     14,
+     53,
+     0
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/classic_library",
+    "offset": [
+     23,
+     53,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     23,
+     52,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     23,
+     61,
+     -3
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     0,
+     58,
+     14
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/center_decor",
+    "offset": [
+     3,
+     58,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     3,
+     57,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     3,
+     67,
+     23
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/room_bridge_5",
+    "offset": [
+     -14,
+     53,
+     0
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/tiered_study",
+    "offset": [
+     -23,
+     53,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/beard_flat",
+    "offset": [
+     -23,
+     52,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:lich_tower/9x9/flat_roof",
+    "offset": [
+     -23,
+     73,
+     3
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     60,
+     -15
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     15,
+     54,
+     1
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -1,
+     59,
+     15
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/lich_passage",
+    "offset": [
+     -15,
+     54,
+     -1
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   }
+  ]
+ ]
+}

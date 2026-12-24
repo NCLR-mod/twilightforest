@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:block_pile",
+ "state_provider": {
+  "id": "twilightforest:twilight_oak_log",
+  "properties": {
+   "axis": "y"
+  }
+ }
+}

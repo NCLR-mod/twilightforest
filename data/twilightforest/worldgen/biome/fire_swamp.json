@@ -1,0 +1,85 @@
+{
+ "attributes": {
+  "minecraft:gameplay/snow_golem_melts": true,
+  "minecraft:visual/ambient_particles": [
+   {
+    "particle": {
+     "type": "minecraft:white_ash"
+    },
+    "probability": 0.015
+   }
+  ],
+  "minecraft:visual/fog_color": "#380a00",
+  "minecraft:visual/sky_color": "#002112",
+  "minecraft:visual/water_fog_color": "#6c2c2c",
+  "minecraft:visual/water_fog_end_distance": {
+   "argument": 0.85,
+   "modifier": "multiply"
+  }
+ },
+ "carvers": [
+  "minecraft:cave",
+  "minecraft:canyon"
+ ],
+ "downfall": 0.4,
+ "effects": {
+  "foliage_color": "#64260f",
+  "grass_color": "#572e23",
+  "water_color": "#2d0700"
+ },
+ "features": [
+  [],
+  [
+   "twilightforest:lava_lake"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "twilightforest:wood_roots",
+   "twilightforest:legacy_coal_ore",
+   "twilightforest:legacy_iron_ore",
+   "twilightforest:legacy_gold_ore",
+   "twilightforest:legacy_redstone_ore",
+   "twilightforest:legacy_diamond_ore",
+   "twilightforest:legacy_lapis_ore",
+   "twilightforest:legacy_copper_ore",
+   "twilightforest:small_andesite",
+   "twilightforest:small_diorite",
+   "twilightforest:small_granite"
+  ],
+  [
+   "twilightforest:plant_roots",
+   "twilightforest:torch_berries"
+  ],
+  [],
+  [
+   "minecraft:patch_grass_plain",
+   "minecraft:patch_taiga_grass",
+   "twilightforest:stone_circle",
+   "twilightforest:outside_stalagmite",
+   "twilightforest:monolith",
+   "twilightforest:hollow_stump",
+   "twilightforest:hollow_log",
+   "twilightforest:tree/swampy_oak_tree",
+   "twilightforest:tree/oak_bush",
+   "twilightforest:fire_jet",
+   "twilightforest:smoker"
+  ],
+  []
+ ],
+ "has_precipitation": false,
+ "spawn_costs": {},
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "temperature": 1.0
+}

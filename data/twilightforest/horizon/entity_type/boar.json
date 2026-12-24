@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:pig",
+ "attributes": {
+  "minecraft:max_health": 16.0,
+  "minecraft:movement_speed": 0.3,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.boar.ambient",
+  "hurt": "twilightforest:entity.twilightforest.boar.hurt",
+  "death": "twilightforest:entity.twilightforest.boar.death"
+ },
+ "texture": "twilightforest:entity/wildboar",
+ "model": "twilightforest:boar#main"
+}

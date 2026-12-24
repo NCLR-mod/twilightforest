@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:netherite_helmet",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "twilightforest:knightmetal"
+  },
+  "minecraft:max_damage": 800
+ },
+ "max_stack_size": 1
+}

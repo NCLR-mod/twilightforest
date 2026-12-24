@@ -1,0 +1,25 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:dense_forest",
+  "twilightforest:oak_savannah",
+  "twilightforest:clearing"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/fallen_trunk",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

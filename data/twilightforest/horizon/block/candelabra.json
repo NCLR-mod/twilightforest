@@ -1,0 +1,21 @@
+{
+ "template": "minecraft:lantern",
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "east",
+    "north",
+    "south",
+    "west"
+   ]
+  },
+  "on_wall": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "facing": "east",
+  "on_wall": "false"
+ }
+}

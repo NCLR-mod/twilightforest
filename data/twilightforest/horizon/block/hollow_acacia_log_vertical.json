@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {},
+ "default_state": {},
+ "item": false,
+ "block_item": "twilightforest:hollow_acacia_log"
+}

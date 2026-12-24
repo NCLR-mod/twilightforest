@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:iron_leggings",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "twilightforest:naga_scale"
+  },
+  "minecraft:max_damage": 300
+ },
+ "max_stack_size": 1
+}

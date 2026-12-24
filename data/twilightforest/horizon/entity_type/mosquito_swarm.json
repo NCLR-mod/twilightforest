@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:endermite",
+ "attributes": {
+  "minecraft:max_health": 6.0,
+  "minecraft:movement_speed": 0.35
+ },
+ "texture": "twilightforest:entity/mosquitoswarm",
+ "model": "twilightforest:mosquito_swarm#main"
+}

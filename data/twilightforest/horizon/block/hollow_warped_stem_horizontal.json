@@ -1,0 +1,20 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "variant": {
+   "type": "enum",
+   "values": [
+    "empty",
+    "moss",
+    "moss_and_grass",
+    "snow",
+    "waterlogged"
+   ]
+  }
+ },
+ "default_state": {
+  "variant": "empty"
+ },
+ "item": false,
+ "block_item": "twilightforest:hollow_warped_stem"
+}

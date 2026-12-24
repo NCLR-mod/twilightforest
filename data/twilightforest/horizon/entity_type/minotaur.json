@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:piglin_brute",
+ "attributes": {
+  "minecraft:max_health": 60.0,
+  "minecraft:movement_speed": 0.28,
+  "minecraft:attack_damage": 9.0,
+  "minecraft:armor": 2.0,
+  "minecraft:follow_range": 48.0,
+  "minecraft:scale": 1.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.minotaur.ambient",
+  "hurt": "twilightforest:entity.twilightforest.minotaur.hurt",
+  "death": "twilightforest:entity.twilightforest.minotaur.death"
+ },
+ "texture": "twilightforest:entity/minotaur",
+ "model": "twilightforest:minotaur#main"
+}

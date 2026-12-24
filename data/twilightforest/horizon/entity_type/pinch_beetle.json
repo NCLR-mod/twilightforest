@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:endermite",
+ "attributes": {
+  "minecraft:max_health": 14.0,
+  "minecraft:movement_speed": 0.32,
+  "minecraft:attack_damage": 3.0,
+  "minecraft:follow_range": 40.0
+ },
+ "sounds": {
+  "ambient": "twilightforest:entity.twilightforest.pinch_beetle.ambient",
+  "hurt": "twilightforest:entity.twilightforest.pinch_beetle.hurt",
+  "death": "twilightforest:entity.twilightforest.pinch_beetle.death"
+ },
+ "texture": "twilightforest:entity/pinchbeetle",
+ "model": "twilightforest:pinch_beetle#main"
+}

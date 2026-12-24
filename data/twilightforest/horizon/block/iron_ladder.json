@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:ladder",
+ "state_properties": {
+  "left": {
+   "type": "boolean"
+  },
+  "right": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "left": "false",
+  "right": "false"
+ }
+}

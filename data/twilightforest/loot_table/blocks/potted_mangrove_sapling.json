@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"entries":[{"type":"minecraft:item","name":"minecraft:flower_pot"}],"rolls":1.0},{"entries":[{"type":"minecraft:item","name":"twilightforest:mangrove_sapling"}],"rolls":1.0}],"random_sequence":"twilightforest:blocks/potted_mangrove_sapling"}

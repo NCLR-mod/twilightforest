@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "active": {
+   "type": "boolean"
+  },
+  "vanished": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "active": "false",
+  "vanished": "false"
+ }
+}

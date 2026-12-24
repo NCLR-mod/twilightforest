@@ -1,0 +1,44 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/final_castle",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/final_castle_dungeon",
+   "offset": [
+    -1,
+    -32,
+    -1
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/final_castle_bell_tower",
+   "offset": [
+    58,
+    0,
+    14
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:final_plateau"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {}
+}

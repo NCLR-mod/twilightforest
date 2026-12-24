@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "locked": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "locked": "false"
+ }
+}

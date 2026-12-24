@@ -1,0 +1,101 @@
+{
+ "type": "twilightforest:landmark",
+ "pieces": [
+  {
+   "template": "twilightforest:camp/campfire_south",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/solo_tent",
+   "offset": [
+    8,
+    0,
+    5
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/open_tent",
+   "offset": [
+    -9,
+    0,
+    5
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/tent/luxury_tent",
+   "offset": [
+    0,
+    0,
+    -10
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/compost_large",
+   "offset": [
+    11,
+    0,
+    -3
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/lumber1",
+   "offset": [
+    -10,
+    0,
+    -4
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/repair_station",
+   "offset": [
+    -8,
+    0,
+    -8
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:camp/deco/pen",
+   "offset": [
+    10,
+    0,
+    -9
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ],
+ "biomes": [
+  "twilightforest:forest",
+  "twilightforest:dense_forest",
+  "twilightforest:oak_savannah"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_box",
+ "spawn_overrides": {}
+}

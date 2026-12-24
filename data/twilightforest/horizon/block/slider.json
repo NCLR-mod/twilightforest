@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:short_grass",
+ "state_properties": {
+  "axis": {
+   "type": "enum",
+   "values": [
+    "x",
+    "y",
+    "z"
+   ]
+  }
+ },
+ "default_state": {
+  "axis": "y"
+ }
+}

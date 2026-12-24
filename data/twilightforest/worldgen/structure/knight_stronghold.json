@@ -1,0 +1,22 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:dark_forest"
+ ],
+ "step": "underground_structures",
+ "terrain_adaptation": "bury",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/knight_stronghold",
+   "offset": [
+    -40,
+    -16,
+    -30
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

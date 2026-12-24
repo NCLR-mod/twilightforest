@@ -1,0 +1,7 @@
+{
+ "template": "minecraft:netherite_pickaxe",
+ "components": {
+  "minecraft:max_damage": 800
+ },
+ "max_stack_size": 1
+}

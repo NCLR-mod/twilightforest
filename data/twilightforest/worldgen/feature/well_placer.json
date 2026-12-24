@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:random_selector",
+ "default": {
+  "feature": "twilightforest:simple_well",
+  "placement": []
+ },
+ "features": []
+}

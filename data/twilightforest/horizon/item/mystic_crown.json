@@ -1,0 +1,10 @@
+{
+ "template": "minecraft:golden_helmet",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "minecraft:gold"
+  }
+ }
+}

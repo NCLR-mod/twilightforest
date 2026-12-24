@@ -1,0 +1,44 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:highlands"
+ ],
+ "step": "top_layer_modification",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/giant_house",
+   "offset": [
+    0,
+    168,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/cloud_tree",
+   "offset": [
+    0,
+    168,
+    -16
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/cloud_tree",
+   "offset": [
+    -16,
+    168,
+    0
+   ],
+   "rotations": [
+    "none"
+   ]
+  }
+ ]
+}

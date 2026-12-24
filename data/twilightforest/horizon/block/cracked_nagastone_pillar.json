@@ -1,0 +1,20 @@
+{
+ "template": "minecraft:stone",
+ "state_properties": {
+  "axis": {
+   "type": "enum",
+   "values": [
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  "reversed": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "axis": "x",
+  "reversed": "false"
+ }
+}

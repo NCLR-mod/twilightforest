@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:iron_boots",
+ "components": {
+  "minecraft:equippable": {
+   "slot": "feet",
+   "asset_id": "twilightforest:arctic"
+  },
+  "minecraft:max_damage": 300
+ },
+ "max_stack_size": 1
+}

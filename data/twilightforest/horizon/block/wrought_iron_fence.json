@@ -1,0 +1,55 @@
+{
+ "template": "minecraft:oak_fence",
+ "state_properties": {
+  "east_fence": {
+   "type": "enum",
+   "values": [
+    "bottom",
+    "full",
+    "middle",
+    "top"
+   ]
+  },
+  "north_fence": {
+   "type": "enum",
+   "values": [
+    "bottom",
+    "full",
+    "middle",
+    "top"
+   ]
+  },
+  "post": {
+   "type": "enum",
+   "values": [
+    "capped",
+    "post"
+   ]
+  },
+  "south_fence": {
+   "type": "enum",
+   "values": [
+    "bottom",
+    "full",
+    "middle",
+    "top"
+   ]
+  },
+  "west_fence": {
+   "type": "enum",
+   "values": [
+    "bottom",
+    "full",
+    "middle",
+    "top"
+   ]
+  }
+ },
+ "default_state": {
+  "east_fence": "bottom",
+  "north_fence": "bottom",
+  "post": "capped",
+  "south_fence": "bottom",
+  "west_fence": "bottom"
+ }
+}

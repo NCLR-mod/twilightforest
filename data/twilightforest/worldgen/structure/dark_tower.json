@@ -1,0 +1,2936 @@
+{
+ "type": "twilightforest:landmark",
+ "biomes": [
+  "twilightforest:dark_forest_center"
+ ],
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {},
+ "pieces": [
+  {
+   "template": "twilightforest:tf_generated/dt_main_0_56",
+   "offset": [
+    -9,
+    0,
+    -9
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    10,
+    0,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_entry",
+   "offset": [
+    15,
+    0,
+    -4
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    10,
+    50,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    2,
+    50,
+    10
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_25",
+   "offset": [
+    5,
+    50,
+    15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    2,
+    70,
+    26
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_key",
+   "offset": [
+    4,
+    70,
+    31
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    -10,
+    0,
+    2
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_entry",
+   "offset": [
+    -15,
+    0,
+    4
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    -10,
+    50,
+    2
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_29",
+   "offset": [
+    -15,
+    50,
+    5
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    -2,
+    50,
+    -10
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_21",
+   "offset": [
+    -5,
+    50,
+    -15
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    -2,
+    66,
+    -26
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_key",
+   "offset": [
+    -4,
+    66,
+    -31
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_main_1_56",
+   "offset": [
+    15,
+    50,
+    -9
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    34,
+    50,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_25",
+   "offset": [
+    39,
+    50,
+    -5
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    34,
+    100,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    26,
+    50,
+    10
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_29",
+   "offset": [
+    29,
+    50,
+    15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    26,
+    74,
+    26
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_key",
+   "offset": [
+    28,
+    74,
+    31
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    26,
+    100,
+    10
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_29",
+   "offset": [
+    29,
+    100,
+    15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    26,
+    124,
+    26
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_key",
+   "offset": [
+    28,
+    124,
+    31
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    14,
+    100,
+    2
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_21",
+   "offset": [
+    9,
+    100,
+    5
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    22,
+    50,
+    -10
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_25",
+   "offset": [
+    19,
+    50,
+    -15
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    22,
+    70,
+    -26
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_key",
+   "offset": [
+    20,
+    70,
+    -31
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    22,
+    100,
+    -10
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_25",
+   "offset": [
+    19,
+    100,
+    -15
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    22,
+    120,
+    -26
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_key",
+   "offset": [
+    20,
+    120,
+    -31
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_main_2_56",
+   "offset": [
+    39,
+    100,
+    -9
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    58,
+    100,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_29",
+   "offset": [
+    63,
+    100,
+    -5
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    58,
+    150,
+    -2
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_trap",
+   "offset": [
+    63,
+    150,
+    -5
+   ],
+   "rotations": [
+    "none"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    50,
+    100,
+    10
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_21",
+   "offset": [
+    53,
+    100,
+    15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    50,
+    150,
+    10
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_trap",
+   "offset": [
+    53,
+    150,
+    15
+   ],
+   "rotations": [
+    "clockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    38,
+    150,
+    2
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_trap",
+   "offset": [
+    33,
+    150,
+    5
+   ],
+   "rotations": [
+    "180"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    46,
+    100,
+    -10
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_wing_29",
+   "offset": [
+    43,
+    100,
+    -15
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_bridge",
+   "offset": [
+    46,
+    150,
+    -10
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  },
+  {
+   "template": "twilightforest:tf_generated/dt_trap",
+   "offset": [
+    43,
+    150,
+    -15
+   ],
+   "rotations": [
+    "counterclockwise_90"
+   ]
+  }
+ ],
+ "segment_variants": [
+  [
+   {
+    "template": "twilightforest:tf_generated/dt_main_0_56",
+    "offset": [
+     -9,
+     0,
+     -9
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     0,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     15,
+     0,
+     -4
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     50,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     50,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     5,
+     50,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     70,
+     26
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     4,
+     70,
+     31
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     0,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     -15,
+     0,
+     4
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     50,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     -15,
+     50,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     50,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -5,
+     50,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     66,
+     -26
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -4,
+     66,
+     -31
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_1_56",
+    "offset": [
+     15,
+     50,
+     -9
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     34,
+     50,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     39,
+     50,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     34,
+     100,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     50,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     29,
+     50,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     74,
+     26
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     28,
+     74,
+     31
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     100,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     29,
+     100,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     124,
+     26
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     28,
+     124,
+     31
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     14,
+     100,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     9,
+     100,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     22,
+     50,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     19,
+     50,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     22,
+     70,
+     -26
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     20,
+     70,
+     -31
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     22,
+     100,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     19,
+     100,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     22,
+     120,
+     -26
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     20,
+     120,
+     -31
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_2_56",
+    "offset": [
+     39,
+     100,
+     -9
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     58,
+     100,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     63,
+     100,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     58,
+     150,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     63,
+     150,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     50,
+     100,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     53,
+     100,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     50,
+     150,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     53,
+     150,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     38,
+     150,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     33,
+     150,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     46,
+     100,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     43,
+     100,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     46,
+     150,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     43,
+     150,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   }
+  ],
+  [
+   {
+    "template": "twilightforest:tf_generated/dt_main_0_61",
+    "offset": [
+     9,
+     0,
+     -9
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     0,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     4,
+     0,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     55,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     55,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     -15,
+     55,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     79,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -31,
+     79,
+     4
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     0,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     -4,
+     0,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     55,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -5,
+     55,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     55,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     15,
+     55,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     75,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     31,
+     75,
+     -4
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_1_56",
+    "offset": [
+     9,
+     55,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     55,
+     34
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     5,
+     55,
+     39
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     105,
+     34
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     55,
+     26
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -15,
+     55,
+     29
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     71,
+     26
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -31,
+     71,
+     28
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     105,
+     26
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -15,
+     105,
+     29
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     121,
+     26
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -31,
+     121,
+     28
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     105,
+     14
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -5,
+     105,
+     9
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     55,
+     22
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     15,
+     55,
+     19
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     79,
+     22
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     31,
+     79,
+     20
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     105,
+     22
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     15,
+     105,
+     19
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     129,
+     22
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     31,
+     129,
+     20
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_2_56",
+    "offset": [
+     9,
+     105,
+     39
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     105,
+     58
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     5,
+     105,
+     63
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     155,
+     58
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     5,
+     155,
+     63
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     105,
+     50
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -15,
+     105,
+     53
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     155,
+     50
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -15,
+     155,
+     53
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     155,
+     38
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -5,
+     155,
+     33
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     105,
+     46
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     15,
+     105,
+     43
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     155,
+     46
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     15,
+     155,
+     43
+    ],
+    "rotations": [
+     "none"
+    ]
+   }
+  ],
+  [
+   {
+    "template": "twilightforest:tf_generated/dt_main_0_56",
+    "offset": [
+     9,
+     0,
+     9
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     0,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     -15,
+     0,
+     4
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     50,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     50,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -5,
+     50,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     66,
+     -26
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -4,
+     66,
+     -31
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     0,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     15,
+     0,
+     -4
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     50,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     15,
+     50,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     50,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     5,
+     50,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     74,
+     26
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     4,
+     74,
+     31
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_1_61",
+    "offset": [
+     -15,
+     50,
+     9
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -34,
+     50,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -39,
+     50,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -34,
+     105,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     50,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -29,
+     50,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     70,
+     -26
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -28,
+     70,
+     -31
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     105,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -29,
+     105,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     125,
+     -26
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -28,
+     125,
+     -31
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -14,
+     105,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     -9,
+     105,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -22,
+     50,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -19,
+     50,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -22,
+     66,
+     26
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -20,
+     66,
+     31
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -22,
+     105,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -19,
+     105,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -22,
+     121,
+     26
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -20,
+     121,
+     31
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_2_61",
+    "offset": [
+     -39,
+     105,
+     9
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -58,
+     105,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -63,
+     105,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -58,
+     160,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -63,
+     160,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -50,
+     105,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     -53,
+     105,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -50,
+     160,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -53,
+     160,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -38,
+     160,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -33,
+     160,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -46,
+     105,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -43,
+     105,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -46,
+     160,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -43,
+     160,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   }
+  ],
+  [
+   {
+    "template": "twilightforest:tf_generated/dt_main_0_61",
+    "offset": [
+     -9,
+     0,
+     9
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     0,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     -4,
+     0,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     55,
+     -10
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     55,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     15,
+     55,
+     -5
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     75,
+     -2
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     31,
+     75,
+     -4
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     0,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_entry",
+    "offset": [
+     4,
+     0,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     55,
+     10
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     5,
+     55,
+     15
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     55,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     -15,
+     55,
+     5
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     71,
+     2
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -31,
+     71,
+     4
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_1_61",
+    "offset": [
+     -9,
+     55,
+     -15
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     55,
+     -34
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -5,
+     55,
+     -39
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     110,
+     -34
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     55,
+     -26
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     15,
+     55,
+     -29
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     79,
+     -26
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     31,
+     79,
+     -28
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     110,
+     -26
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     15,
+     110,
+     -29
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     26,
+     134,
+     -26
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     31,
+     134,
+     -28
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     110,
+     -14
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     5,
+     110,
+     -9
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     55,
+     -22
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -15,
+     55,
+     -19
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     75,
+     -22
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -31,
+     75,
+     -20
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     110,
+     -22
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_25",
+    "offset": [
+     -15,
+     110,
+     -19
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -26,
+     130,
+     -22
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_key",
+    "offset": [
+     -31,
+     130,
+     -20
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_main_2_56",
+    "offset": [
+     -9,
+     110,
+     -39
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     110,
+     -58
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     -5,
+     110,
+     -63
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -2,
+     160,
+     -58
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -5,
+     160,
+     -63
+    ],
+    "rotations": [
+     "counterclockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     110,
+     -50
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_21",
+    "offset": [
+     15,
+     110,
+     -53
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     10,
+     160,
+     -50
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     15,
+     160,
+     -53
+    ],
+    "rotations": [
+     "none"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     2,
+     160,
+     -38
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     5,
+     160,
+     -33
+    ],
+    "rotations": [
+     "clockwise_90"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     110,
+     -46
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_wing_29",
+    "offset": [
+     -15,
+     110,
+     -43
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_bridge",
+    "offset": [
+     -10,
+     160,
+     -46
+    ],
+    "rotations": [
+     "180"
+    ]
+   },
+   {
+    "template": "twilightforest:tf_generated/dt_trap",
+    "offset": [
+     -15,
+     160,
+     -43
+    ],
+    "rotations": [
+     "180"
+    ]
+   }
+  ]
+ ]
+}
