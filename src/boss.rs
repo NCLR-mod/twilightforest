@@ -19,6 +19,7 @@
 
 mod bars;
 mod hydra;
+mod knight_phantom;
 mod lich;
 mod minoshroom;
 mod naga;
@@ -75,6 +76,7 @@ pub(crate) fn boss_of(kind: &str) -> Option<Boss> {
         "twilightforest:alpha_yeti" => Some(Boss::AlphaYeti),
         "twilightforest:yeti" => Some(Boss::Yeti),
         "twilightforest:lich_minion" => Some(Boss::LichMinion),
+        "twilightforest:knight_phantom" => Some(Boss::KnightPhantom),
         _ => None,
     }
 }
@@ -91,6 +93,7 @@ pub(crate) enum Boss {
     AlphaYeti,
     Yeti,
     LichMinion,
+    KnightPhantom,
 }
 
 /// Where a goal does not say what it needs: the priority vanilla gives it.
@@ -120,6 +123,7 @@ pub(crate) fn install(host: &mut dyn mod_api::ServerHost, mob: MobRef, kind: &st
         Boss::AlphaYeti => yeti::goals(host, mob, true),
         Boss::Yeti => yeti::goals(host, mob, false),
         Boss::LichMinion => yeti::goals(host, mob, false),
+        Boss::KnightPhantom => knight_phantom::goals(host, mob),
     };
 }
 
