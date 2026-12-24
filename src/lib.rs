@@ -21,6 +21,7 @@ use std::collections::HashMap;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{Mutex, OnceLock};
 
+mod ai;
 mod boss;
 mod cubes;
 mod mobs;
@@ -4521,20 +4522,46 @@ impl Hooks for TwilightForest {
         crate::render::register_renderers(event);
     }
 
-    /// Gives a boss or a Twilight Forest creature its goal set as it joins.
+    /// A wasm custom goal registered by `ai::register` asks for one lifecycle op.
+    fn wasm_mob_goal(
+        &self,
+        host: &dyn mod_api::Host,
+        event: &mut mod_api::WasmMobGoalEvent<'_>,
+    ) -> Option<mod_api::WasmGoalAnswer> {
+        ai::on_wasm_goal(host, event)
+    }
+
+    /// Opt into per-entity tick events so `ai::on_entity_tick` drives combat and
+    /// Twilight Forest signature behaviours for every creature.
+    fn entity_tick_listened(&self, _host: &mut dyn ServerHost, event: &mut mod_api::EntityTickListenedEvent) {
+        event.listened = true;
+    }
+
+    fn entity_tick_pre(
+        &self,
+        host: &mut dyn ServerHost,
+        event: &mut mod_api::EntityTickPreEvent<'_>,
+    ) -> Flow {
+        if let Some(entity) = host.entity(event.entity) {
+            ai::on_entity_pre(host, entity, event.kind);
+        }
+        Flow::Continue
+    }
+
+    fn entity_tick_post(&self, host: &mut dyn ServerHost, event: &mut mod_api::EntityTickPostEvent<'_>) {
+        if let Some(entity) = host.entity(event.entity) {
+            ai::on_entity_tick(host, entity, event.kind);
+        }
+    }
+
+    /// Gives a boss its goal set as it joins. Regular creatures use the WASM
+    /// goal selectors registered by `ai::register` instead.
     fn entity_join_level(
         &self,
         host: &mut dyn ServerHost,
         event: &mut mod_api::EntityJoinLevelEvent<'_>,
     ) -> Flow {
-        let flow = crate::boss::on_join(host, event);
-        if crate::boss::boss_of(&event.kind).is_none()
-            && let Some(handle) = host.entity(event.entity)
-            && let Some(mob) = host.mob(handle)
-        {
-            crate::mobs::install(host, mob, &event.kind);
-        }
-        flow
+        crate::boss::on_join(host, event)
     }
 
     /// Sizes a boss to the box the original gives it.
@@ -4926,10 +4953,7 @@ impl Hooks for TwilightForest {
             load_explored(host);
             progression::load(host);
         }
-        let tick = HYDRA_TICKS.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-        if tick % 20 == 0 {
-            crate::mobs::signature_tick(host, tick);
-        }
+        let _tick = HYDRA_TICKS.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
         crate::worldgen::worldgen_tick(host);
         naga_segments_tick(host);
         boss_spawner_tick(host);
@@ -5376,6 +5400,7 @@ impl Hooks for TwilightForest {
             r.register_recipe_type(name);
             r.register_raw_recipe_serializer(name, name);
         }
+        ai::register(r);
     }
 
     /// A thrown diamond is the portal catalyst: check at its landing tick
