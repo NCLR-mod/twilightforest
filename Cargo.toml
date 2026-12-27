@@ -8,6 +8,6 @@ horizon-mod-api = { path = "/Users/tiaolou/horizon/crates/horizon-mod-api" }
 horizon-core = { path = "/Users/tiaolou/horizon/crates/horizon-core" }
 
 [package.metadata.horizon]
-sdk = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
+sdk = "2da1c007d805b4090fc10812762944a3d1a59667"
 
 [workspace]
