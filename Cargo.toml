@@ -4,8 +4,8 @@ version = "0.8.0"
 edition = "2024"
 
 [dependencies]
-horizon-mod-api = { path = "../horizon/crates/horizon-mod-api" }
-horizon-core = { path = "../horizon/crates/horizon-core" }
+horizon-mod-api = { path = "/Users/tiaolou/horizon/crates/horizon-mod-api" }
+horizon-core = { path = "/Users/tiaolou/horizon/crates/horizon-core" }
 
 [package.metadata.horizon]
 sdk = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
